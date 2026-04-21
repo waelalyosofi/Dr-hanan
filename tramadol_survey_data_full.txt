@@ -1,0 +1,2003 @@
+بيانات استبيان الترامادول (100 استجابة كاملة)
+============================================
+
+الحالة رقم 1:
+العمر: 19.0
+الجنس: Female
+الكلية: Engineer
+الحالة الاجتماعية: Single
+السكن: On campus
+الدخل: Middle
+مشاكل عائلية: No
+الحالة الوظيفية: Unemployed
+ألم مزمن: No
+سمع بالترامادول: No
+استخدم الترامادول: No
+سهولة الحصول: Difficult
+آخر استخدام: More than one months ago
+التكرار: Daily
+الضغط الأكاديمي: Sometimes
+القلق والاكتئاب: Sometimes
+تأثير الضغط: Not applicable
+------------------------------
+
+الحالة رقم 2:
+العمر: 19.0
+الجنس: Female
+الكلية: Management
+الحالة الاجتماعية: Single
+السكن: On campus
+الدخل: Low
+مشاكل عائلية: No
+الحالة الوظيفية: Unemployed
+ألم مزمن: No
+سمع بالترامادول: Yes
+استخدم الترامادول: No
+سهولة الحصول: Great Difficult
+آخر استخدام: Less than one month
+التكرار: Monthly
+الضغط الأكاديمي: Always
+القلق والاكتئاب: Never
+تأثير الضغط: Not applicable
+------------------------------
+
+الحالة رقم 3:
+العمر: 23.0
+الجنس: Male
+الكلية: Management
+الحالة الاجتماعية: Single
+السكن: On campus
+الدخل: Middle
+مشاكل عائلية: No
+الحالة الوظيفية: Employed full-time
+ألم مزمن: No
+سمع بالترامادول: Yes
+استخدم الترامادول: No
+سهولة الحصول: Easily
+آخر استخدام: Less than one month
+التكرار: Monthly
+الضغط الأكاديمي: Always
+القلق والاكتئاب: Sometimes
+تأثير الضغط: Yes
+------------------------------
+
+الحالة رقم 4:
+العمر: 29.0
+الجنس: Female
+الكلية: Engineer
+الحالة الاجتماعية: Single
+السكن: On campus
+الدخل: Middle
+مشاكل عائلية: No
+الحالة الوظيفية: Unemployed
+ألم مزمن: No
+سمع بالترامادول: Yes
+استخدم الترامادول: No
+سهولة الحصول: Easily
+آخر استخدام: More than one months ago
+التكرار: Daily
+الضغط الأكاديمي: Sometimes
+القلق والاكتئاب: Always
+تأثير الضغط: Not applicable
+------------------------------
+
+الحالة رقم 5:
+العمر: 28.0
+الجنس: Male
+الكلية: Medicine
+الحالة الاجتماعية: Married
+السكن: On campus
+الدخل: Middle
+مشاكل عائلية: Yes
+الحالة الوظيفية: Unemployed
+ألم مزمن: No
+سمع بالترامادول: Yes
+استخدم الترامادول: No
+سهولة الحصول: Difficult
+آخر استخدام: More than one months ago
+التكرار: Weekly
+الضغط الأكاديمي: Sometimes
+القلق والاكتئاب: Sometimes
+تأثير الضغط: Not applicable
+------------------------------
+
+الحالة رقم 6:
+العمر: 25.0
+الجنس: Female
+الكلية: Engineer
+الحالة الاجتماعية: Single
+السكن: Off campus with family
+الدخل: Middle
+مشاكل عائلية: Yes
+الحالة الوظيفية: Unemployed
+ألم مزمن: No
+سمع بالترامادول: Yes
+استخدم الترامادول: No
+سهولة الحصول: Difficult
+آخر استخدام: Less than one month
+التكرار: Less than monthly
+الضغط الأكاديمي: Always
+القلق والاكتئاب: Never
+تأثير الضغط: Yes
+------------------------------
+
+الحالة رقم 7:
+العمر: 23.0
+الجنس: Male
+الكلية: Management
+الحالة الاجتماعية: Single
+السكن: On campus
+الدخل: High
+مشاكل عائلية: Yes
+الحالة الوظيفية: Unemployed
+ألم مزمن: Yes
+سمع بالترامادول: Yes
+استخدم الترامادول: Yes
+سهولة الحصول: Difficult
+آخر استخدام: More than one months ago
+التكرار: Weekly
+الضغط الأكاديمي: Always
+القلق والاكتئاب: Never
+تأثير الضغط: Yes
+------------------------------
+
+الحالة رقم 8:
+العمر: 22.0
+الجنس: Male
+الكلية: Engineer
+الحالة الاجتماعية: Single
+السكن: Off campus alone/with friends
+الدخل: Low
+مشاكل عائلية: No
+الحالة الوظيفية: Unemployed
+ألم مزمن: No
+سمع بالترامادول: Yes
+استخدم الترامادول: No
+سهولة الحصول: Great Difficult
+آخر استخدام: Less than one month
+التكرار: Weekly
+الضغط الأكاديمي: Sometimes
+القلق والاكتئاب: Sometimes
+تأثير الضغط: Not applicable
+------------------------------
+
+الحالة رقم 9:
+العمر: 25.0
+الجنس: Female
+الكلية: Engineer
+الحالة الاجتماعية: Married
+السكن: On campus
+الدخل: High
+مشاكل عائلية: No
+الحالة الوظيفية: Unemployed
+ألم مزمن: No
+سمع بالترامادول: Yes
+استخدم الترامادول: No
+سهولة الحصول: Easily
+آخر استخدام: More than one months ago
+التكرار: Monthly
+الضغط الأكاديمي: Sometimes
+القلق والاكتئاب: Sometimes
+تأثير الضغط: Yes
+------------------------------
+
+الحالة رقم 10:
+العمر: 21.0
+الجنس: Male
+الكلية: Medicine
+الحالة الاجتماعية: Single
+السكن: Off campus with family
+الدخل: Low
+مشاكل عائلية: No
+الحالة الوظيفية: Unemployed
+ألم مزمن: No
+سمع بالترامادول: Yes
+استخدم الترامادول: No
+سهولة الحصول: Difficult
+آخر استخدام: More than one months ago
+التكرار: Monthly
+الضغط الأكاديمي: Always
+القلق والاكتئاب: Never
+تأثير الضغط: Yes
+------------------------------
+
+الحالة رقم 11:
+العمر: 18.0
+الجنس: Female
+الكلية: Engineer
+الحالة الاجتماعية: Single
+السكن: Off campus alone/with friends
+الدخل: High
+مشاكل عائلية: No
+الحالة الوظيفية: Employed full-time
+ألم مزمن: No
+سمع بالترامادول: Yes
+استخدم الترامادول: Yes
+سهولة الحصول: Easily
+آخر استخدام: More than one months ago
+التكرار: Monthly
+الضغط الأكاديمي: Always
+القلق والاكتئاب: Always
+تأثير الضغط: Yes
+------------------------------
+
+الحالة رقم 12:
+العمر: 20.0
+الجنس: Male
+الكلية: Management
+الحالة الاجتماعية: Single
+السكن: Off campus with family
+الدخل: Middle
+مشاكل عائلية: No
+الحالة الوظيفية: Unemployed
+ألم مزمن: No
+سمع بالترامادول: Yes
+استخدم الترامادول: No
+سهولة الحصول: Easily
+آخر استخدام: More than one months ago
+التكرار: Not currently using
+الضغط الأكاديمي: Always
+القلق والاكتئاب: Sometimes
+تأثير الضغط: Not applicable
+------------------------------
+
+الحالة رقم 13:
+العمر: 19.0
+الجنس: Male
+الكلية: Management
+الحالة الاجتماعية: Married
+السكن: Off campus with family
+الدخل: Middle
+مشاكل عائلية: No
+الحالة الوظيفية: Unemployed
+ألم مزمن: No
+سمع بالترامادول: No
+استخدم الترامادول: No
+سهولة الحصول: Easily
+آخر استخدام: More than one months ago
+التكرار: Monthly
+الضغط الأكاديمي: Sometimes
+القلق والاكتئاب: Sometimes
+تأثير الضغط: Yes
+------------------------------
+
+الحالة رقم 14:
+العمر: 26.0
+الجنس: Female
+الكلية: Management
+الحالة الاجتماعية: Single
+السكن: On campus
+الدخل: Middle
+مشاكل عائلية: No
+الحالة الوظيفية: Unemployed
+ألم مزمن: No
+سمع بالترامادول: Yes
+استخدم الترامادول: No
+سهولة الحصول: Difficult
+آخر استخدام: Less than one month
+التكرار: Weekly
+الضغط الأكاديمي: Always
+القلق والاكتئاب: Always
+تأثير الضغط: Not applicable
+------------------------------
+
+الحالة رقم 15:
+العمر: 19.0
+الجنس: Male
+الكلية: Management
+الحالة الاجتماعية: Single
+السكن: On campus
+الدخل: Low
+مشاكل عائلية: Yes
+الحالة الوظيفية: Unemployed
+ألم مزمن: No
+سمع بالترامادول: Yes
+استخدم الترامادول: No
+سهولة الحصول: Easily
+آخر استخدام: Less than one month
+التكرار: Less than monthly
+الضغط الأكاديمي: Sometimes
+القلق والاكتئاب: Sometimes
+تأثير الضغط: Yes
+------------------------------
+
+الحالة رقم 16:
+العمر: 21.0
+الجنس: Male
+الكلية: Medicine
+الحالة الاجتماعية: Single
+السكن: Off campus with family
+الدخل: Middle
+مشاكل عائلية: Yes
+الحالة الوظيفية: Unemployed
+ألم مزمن: No
+سمع بالترامادول: Yes
+استخدم الترامادول: Yes
+سهولة الحصول: Difficult
+آخر استخدام: More than one months ago
+التكرار: Not currently using
+الضغط الأكاديمي: Sometimes
+القلق والاكتئاب: Always
+تأثير الضغط: Not applicable
+------------------------------
+
+الحالة رقم 17:
+العمر: 21.0
+الجنس: Male
+الكلية: Medicine
+الحالة الاجتماعية: Single
+السكن: Off campus alone/with friends
+الدخل: Middle
+مشاكل عائلية: No
+الحالة الوظيفية: Unemployed
+ألم مزمن: Yes
+سمع بالترامادول: Yes
+استخدم الترامادول: No
+سهولة الحصول: Easily
+آخر استخدام: Less than one month
+التكرار: Less than monthly
+الضغط الأكاديمي: Sometimes
+القلق والاكتئاب: Sometimes
+تأثير الضغط: Not applicable
+------------------------------
+
+الحالة رقم 18:
+العمر: 19.0
+الجنس: Female
+الكلية: Medicine
+الحالة الاجتماعية: Single
+السكن: On campus
+الدخل: Middle
+مشاكل عائلية: Yes
+الحالة الوظيفية: Employed full-time
+ألم مزمن: No
+سمع بالترامادول: Yes
+استخدم الترامادول: No
+سهولة الحصول: Easily
+آخر استخدام: Less than one month
+التكرار: Monthly
+الضغط الأكاديمي: Sometimes
+القلق والاكتئاب: Sometimes
+تأثير الضغط: Yes
+------------------------------
+
+الحالة رقم 19:
+العمر: 25.0
+الجنس: Male
+الكلية: Engineer
+الحالة الاجتماعية: Single
+السكن: Off campus with family
+الدخل: Middle
+مشاكل عائلية: Yes
+الحالة الوظيفية: Employed part-time
+ألم مزمن: No
+سمع بالترامادول: Yes
+استخدم الترامادول: No
+سهولة الحصول: Easily
+آخر استخدام: Less than one month
+التكرار: Weekly
+الضغط الأكاديمي: Always
+القلق والاكتئاب: Always
+تأثير الضغط: Yes
+------------------------------
+
+الحالة رقم 20:
+العمر: 19.0
+الجنس: Male
+الكلية: Management
+الحالة الاجتماعية: Married
+السكن: Off campus with family
+الدخل: Middle
+مشاكل عائلية: Yes
+الحالة الوظيفية: Employed part-time
+ألم مزمن: No
+سمع بالترامادول: Yes
+استخدم الترامادول: No
+سهولة الحصول: Easily
+آخر استخدام: More than one months ago
+التكرار: Less than monthly
+الضغط الأكاديمي: Sometimes
+القلق والاكتئاب: Sometimes
+تأثير الضغط: Yes
+------------------------------
+
+الحالة رقم 21:
+العمر: 20.0
+الجنس: Female
+الكلية: Medicine
+الحالة الاجتماعية: Married
+السكن: Off campus with family
+الدخل: High
+مشاكل عائلية: No
+الحالة الوظيفية: Unemployed
+ألم مزمن: No
+سمع بالترامادول: Yes
+استخدم الترامادول: No
+سهولة الحصول: Great Difficult
+آخر استخدام: Less than one month
+التكرار: Monthly
+الضغط الأكاديمي: Never
+القلق والاكتئاب: Sometimes
+تأثير الضغط: No
+------------------------------
+
+الحالة رقم 22:
+العمر: 20.0
+الجنس: Female
+الكلية: Engineer
+الحالة الاجتماعية: Single
+السكن: Off campus alone/with friends
+الدخل: Middle
+مشاكل عائلية: No
+الحالة الوظيفية: Unemployed
+ألم مزمن: No
+سمع بالترامادول: Yes
+استخدم الترامادول: No
+سهولة الحصول: Great Difficult
+آخر استخدام: Less than one month
+التكرار: Monthly
+الضغط الأكاديمي: Always
+القلق والاكتئاب: Sometimes
+تأثير الضغط: No
+------------------------------
+
+الحالة رقم 23:
+العمر: 24.0
+الجنس: Male
+الكلية: Medicine
+الحالة الاجتماعية: Single
+السكن: On campus
+الدخل: Middle
+مشاكل عائلية: Yes
+الحالة الوظيفية: Unemployed
+ألم مزمن: No
+سمع بالترامادول: Yes
+استخدم الترامادول: No
+سهولة الحصول: Difficult
+آخر استخدام: More than one months ago
+التكرار: Not currently using
+الضغط الأكاديمي: Always
+القلق والاكتئاب: Never
+تأثير الضغط: No
+------------------------------
+
+الحالة رقم 24:
+العمر: 24.0
+الجنس: Male
+الكلية: Engineer
+الحالة الاجتماعية: Single
+السكن: On campus
+الدخل: High
+مشاكل عائلية: No
+الحالة الوظيفية: Unemployed
+ألم مزمن: No
+سمع بالترامادول: Yes
+استخدم الترامادول: Yes
+سهولة الحصول: Great Difficult
+آخر استخدام: Less than one month
+التكرار: Not currently using
+الضغط الأكاديمي: Sometimes
+القلق والاكتئاب: Always
+تأثير الضغط: No
+------------------------------
+
+الحالة رقم 25:
+العمر: 20.0
+الجنس: Female
+الكلية: Management
+الحالة الاجتماعية: Single
+السكن: Off campus with family
+الدخل: Middle
+مشاكل عائلية: No
+الحالة الوظيفية: Unemployed
+ألم مزمن: Yes
+سمع بالترامادول: Yes
+استخدم الترامادول: No
+سهولة الحصول: Great Difficult
+آخر استخدام: Less than one month
+التكرار: Not currently using
+الضغط الأكاديمي: Sometimes
+القلق والاكتئاب: Always
+تأثير الضغط: No
+------------------------------
+
+الحالة رقم 26:
+العمر: 21.0
+الجنس: Male
+الكلية: Engineer
+الحالة الاجتماعية: Single
+السكن: Off campus alone/with friends
+الدخل: Low
+مشاكل عائلية: No
+الحالة الوظيفية: Unemployed
+ألم مزمن: No
+سمع بالترامادول: Yes
+استخدم الترامادول: Yes
+سهولة الحصول: Great Difficult
+آخر استخدام: More than one months ago
+التكرار: Daily
+الضغط الأكاديمي: Sometimes
+القلق والاكتئاب: Never
+تأثير الضغط: No
+------------------------------
+
+الحالة رقم 27:
+العمر: 23.0
+الجنس: Male
+الكلية: Management
+الحالة الاجتماعية: Married
+السكن: Off campus with family
+الدخل: Middle
+مشاكل عائلية: Yes
+الحالة الوظيفية: Employed part-time
+ألم مزمن: Yes
+سمع بالترامادول: Yes
+استخدم الترامادول: No
+سهولة الحصول: Difficult
+آخر استخدام: More than one months ago
+التكرار: Not currently using
+الضغط الأكاديمي: Sometimes
+القلق والاكتئاب: Sometimes
+تأثير الضغط: No
+------------------------------
+
+الحالة رقم 28:
+العمر: 27.0
+الجنس: Male
+الكلية: Engineer
+الحالة الاجتماعية: Single
+السكن: On campus
+الدخل: Middle
+مشاكل عائلية: No
+الحالة الوظيفية: Unemployed
+ألم مزمن: No
+سمع بالترامادول: Yes
+استخدم الترامادول: No
+سهولة الحصول: Difficult
+آخر استخدام: Less than one month
+التكرار: Weekly
+الضغط الأكاديمي: Always
+القلق والاكتئاب: Sometimes
+تأثير الضغط: Yes
+------------------------------
+
+الحالة رقم 29:
+العمر: 28.0
+الجنس: Female
+الكلية: Engineer
+الحالة الاجتماعية: Single
+السكن: Off campus with family
+الدخل: Low
+مشاكل عائلية: Yes
+الحالة الوظيفية: Unemployed
+ألم مزمن: No
+سمع بالترامادول: Yes
+استخدم الترامادول: No
+سهولة الحصول: Easily
+آخر استخدام: Less than one month
+التكرار: Less than monthly
+الضغط الأكاديمي: Sometimes
+القلق والاكتئاب: Sometimes
+تأثير الضغط: No
+------------------------------
+
+الحالة رقم 30:
+العمر: 20.0
+الجنس: Female
+الكلية: Engineer
+الحالة الاجتماعية: Married
+السكن: Off campus with family
+الدخل: High
+مشاكل عائلية: No
+الحالة الوظيفية: Employed full-time
+ألم مزمن: No
+سمع بالترامادول: Yes
+استخدم الترامادول: No
+سهولة الحصول: Great Difficult
+آخر استخدام: More than one months ago
+التكرار: Monthly
+الضغط الأكاديمي: Sometimes
+القلق والاكتئاب: Always
+تأثير الضغط: Not applicable
+------------------------------
+
+الحالة رقم 31:
+العمر: 24.0
+الجنس: Male
+الكلية: Medicine
+الحالة الاجتماعية: Married
+السكن: On campus
+الدخل: High
+مشاكل عائلية: Yes
+الحالة الوظيفية: Unemployed
+ألم مزمن: No
+سمع بالترامادول: Yes
+استخدم الترامادول: No
+سهولة الحصول: Difficult
+آخر استخدام: More than one months ago
+التكرار: Less than monthly
+الضغط الأكاديمي: Sometimes
+القلق والاكتئاب: Never
+تأثير الضغط: Yes
+------------------------------
+
+الحالة رقم 32:
+العمر: 18.0
+الجنس: Female
+الكلية: Management
+الحالة الاجتماعية: Single
+السكن: Off campus with family
+الدخل: Middle
+مشاكل عائلية: No
+الحالة الوظيفية: Unemployed
+ألم مزمن: No
+سمع بالترامادول: Yes
+استخدم الترامادول: Yes
+سهولة الحصول: Difficult
+آخر استخدام: More than one months ago
+التكرار: Weekly
+الضغط الأكاديمي: Sometimes
+القلق والاكتئاب: Sometimes
+تأثير الضغط: Yes
+------------------------------
+
+الحالة رقم 33:
+العمر: 24.0
+الجنس: Male
+الكلية: Engineer
+الحالة الاجتماعية: Single
+السكن: Off campus with family
+الدخل: Middle
+مشاكل عائلية: No
+الحالة الوظيفية: Unemployed
+ألم مزمن: No
+سمع بالترامادول: Yes
+استخدم الترامادول: No
+سهولة الحصول: Great Difficult
+آخر استخدام: More than one months ago
+التكرار: Not currently using
+الضغط الأكاديمي: Sometimes
+القلق والاكتئاب: Sometimes
+تأثير الضغط: Not applicable
+------------------------------
+
+الحالة رقم 34:
+العمر: 29.0
+الجنس: Male
+الكلية: Medicine
+الحالة الاجتماعية: Married
+السكن: Off campus alone/with friends
+الدخل: Middle
+مشاكل عائلية: Yes
+الحالة الوظيفية: Unemployed
+ألم مزمن: No
+سمع بالترامادول: Yes
+استخدم الترامادول: No
+سهولة الحصول: Difficult
+آخر استخدام: More than one months ago
+التكرار: Monthly
+الضغط الأكاديمي: Always
+القلق والاكتئاب: Sometimes
+تأثير الضغط: No
+------------------------------
+
+الحالة رقم 35:
+العمر: 25.0
+الجنس: Female
+الكلية: Medicine
+الحالة الاجتماعية: Single
+السكن: Off campus alone/with friends
+الدخل: Middle
+مشاكل عائلية: Yes
+الحالة الوظيفية: Unemployed
+ألم مزمن: No
+سمع بالترامادول: Yes
+استخدم الترامادول: No
+سهولة الحصول: Great Difficult
+آخر استخدام: Less than one month
+التكرار: Weekly
+الضغط الأكاديمي: Sometimes
+القلق والاكتئاب: Always
+تأثير الضغط: No
+------------------------------
+
+الحالة رقم 36:
+العمر: 25.0
+الجنس: Male
+الكلية: Engineer
+الحالة الاجتماعية: Single
+السكن: Off campus alone/with friends
+الدخل: Low
+مشاكل عائلية: No
+الحالة الوظيفية: Employed part-time
+ألم مزمن: No
+سمع بالترامادول: Yes
+استخدم الترامادول: Yes
+سهولة الحصول: Difficult
+آخر استخدام: Less than one month
+التكرار: Less than monthly
+الضغط الأكاديمي: Sometimes
+القلق والاكتئاب: Sometimes
+تأثير الضغط: Yes
+------------------------------
+
+الحالة رقم 37:
+العمر: 18.0
+الجنس: Female
+الكلية: Management
+الحالة الاجتماعية: Single
+السكن: Off campus with family
+الدخل: Middle
+مشاكل عائلية: Yes
+الحالة الوظيفية: Unemployed
+ألم مزمن: No
+سمع بالترامادول: Yes
+استخدم الترامادول: No
+سهولة الحصول: Great Difficult
+آخر استخدام: More than one months ago
+التكرار: Less than monthly
+الضغط الأكاديمي: Never
+القلق والاكتئاب: Sometimes
+تأثير الضغط: No
+------------------------------
+
+الحالة رقم 38:
+العمر: 22.0
+الجنس: Female
+الكلية: Medicine
+الحالة الاجتماعية: Single
+السكن: Off campus with family
+الدخل: Middle
+مشاكل عائلية: Yes
+الحالة الوظيفية: Employed part-time
+ألم مزمن: No
+سمع بالترامادول: Yes
+استخدم الترامادول: No
+سهولة الحصول: Easily
+آخر استخدام: More than one months ago
+التكرار: Not currently using
+الضغط الأكاديمي: Sometimes
+القلق والاكتئاب: Never
+تأثير الضغط: Not applicable
+------------------------------
+
+الحالة رقم 39:
+العمر: 24.0
+الجنس: Female
+الكلية: Medicine
+الحالة الاجتماعية: Single
+السكن: On campus
+الدخل: Low
+مشاكل عائلية: No
+الحالة الوظيفية: Unemployed
+ألم مزمن: No
+سمع بالترامادول: Yes
+استخدم الترامادول: Yes
+سهولة الحصول: Difficult
+آخر استخدام: Less than one month
+التكرار: Monthly
+الضغط الأكاديمي: Sometimes
+القلق والاكتئاب: Sometimes
+تأثير الضغط: No
+------------------------------
+
+الحالة رقم 40:
+العمر: 26.0
+الجنس: Female
+الكلية: Management
+الحالة الاجتماعية: Single
+السكن: Off campus alone/with friends
+الدخل: High
+مشاكل عائلية: Yes
+الحالة الوظيفية: Employed full-time
+ألم مزمن: No
+سمع بالترامادول: No
+استخدم الترامادول: No
+سهولة الحصول: Easily
+آخر استخدام: More than one months ago
+التكرار: Weekly
+الضغط الأكاديمي: Sometimes
+القلق والاكتئاب: Always
+تأثير الضغط: No
+------------------------------
+
+الحالة رقم 41:
+العمر: 22.0
+الجنس: Male
+الكلية: Management
+الحالة الاجتماعية: Single
+السكن: Off campus with family
+الدخل: Middle
+مشاكل عائلية: No
+الحالة الوظيفية: Unemployed
+ألم مزمن: No
+سمع بالترامادول: Yes
+استخدم الترامادول: No
+سهولة الحصول: Difficult
+آخر استخدام: More than one months ago
+التكرار: Not currently using
+الضغط الأكاديمي: Sometimes
+القلق والاكتئاب: Always
+تأثير الضغط: Not applicable
+------------------------------
+
+الحالة رقم 42:
+العمر: 25.0
+الجنس: Male
+الكلية: Engineer
+الحالة الاجتماعية: Single
+السكن: On campus
+الدخل: Middle
+مشاكل عائلية: No
+الحالة الوظيفية: Unemployed
+ألم مزمن: No
+سمع بالترامادول: No
+استخدم الترامادول: No
+سهولة الحصول: Difficult
+آخر استخدام: More than one months ago
+التكرار: Monthly
+الضغط الأكاديمي: Sometimes
+القلق والاكتئاب: Always
+تأثير الضغط: No
+------------------------------
+
+الحالة رقم 43:
+العمر: 22.0
+الجنس: Male
+الكلية: Engineer
+الحالة الاجتماعية: Single
+السكن: Off campus with family
+الدخل: Middle
+مشاكل عائلية: No
+الحالة الوظيفية: Unemployed
+ألم مزمن: No
+سمع بالترامادول: Yes
+استخدم الترامادول: No
+سهولة الحصول: Difficult
+آخر استخدام: More than one months ago
+التكرار: Weekly
+الضغط الأكاديمي: Sometimes
+القلق والاكتئاب: Sometimes
+تأثير الضغط: Yes
+------------------------------
+
+الحالة رقم 44:
+العمر: 26.0
+الجنس: Female
+الكلية: Management
+الحالة الاجتماعية: Married
+السكن: On campus
+الدخل: Middle
+مشاكل عائلية: Yes
+الحالة الوظيفية: Unemployed
+ألم مزمن: Yes
+سمع بالترامادول: Yes
+استخدم الترامادول: No
+سهولة الحصول: Difficult
+آخر استخدام: More than one months ago
+التكرار: Not currently using
+الضغط الأكاديمي: Sometimes
+القلق والاكتئاب: Sometimes
+تأثير الضغط: Not applicable
+------------------------------
+
+الحالة رقم 45:
+العمر: 24.0
+الجنس: Male
+الكلية: Management
+الحالة الاجتماعية: Married
+السكن: Off campus with family
+الدخل: Middle
+مشاكل عائلية: No
+الحالة الوظيفية: Employed full-time
+ألم مزمن: Yes
+سمع بالترامادول: Yes
+استخدم الترامادول: No
+سهولة الحصول: Easily
+آخر استخدام: More than one months ago
+التكرار: Less than monthly
+الضغط الأكاديمي: Sometimes
+القلق والاكتئاب: Always
+تأثير الضغط: Yes
+------------------------------
+
+الحالة رقم 46:
+العمر: 23.0
+الجنس: Male
+الكلية: Engineer
+الحالة الاجتماعية: Married
+السكن: Off campus with family
+الدخل: Low
+مشاكل عائلية: No
+الحالة الوظيفية: Unemployed
+ألم مزمن: No
+سمع بالترامادول: Yes
+استخدم الترامادول: No
+سهولة الحصول: Difficult
+آخر استخدام: More than one months ago
+التكرار: Not currently using
+الضغط الأكاديمي: Always
+القلق والاكتئاب: Sometimes
+تأثير الضغط: No
+------------------------------
+
+الحالة رقم 47:
+العمر: 24.0
+الجنس: Male
+الكلية: Management
+الحالة الاجتماعية: Single
+السكن: On campus
+الدخل: Low
+مشاكل عائلية: Yes
+الحالة الوظيفية: Unemployed
+ألم مزمن: No
+سمع بالترامادول: Yes
+استخدم الترامادول: No
+سهولة الحصول: Easily
+آخر استخدام: Less than one month
+التكرار: Not currently using
+الضغط الأكاديمي: Always
+القلق والاكتئاب: Always
+تأثير الضغط: Yes
+------------------------------
+
+الحالة رقم 48:
+العمر: 27.0
+الجنس: Female
+الكلية: Management
+الحالة الاجتماعية: Single
+السكن: Off campus with family
+الدخل: Middle
+مشاكل عائلية: No
+الحالة الوظيفية: Employed full-time
+ألم مزمن: No
+سمع بالترامادول: Yes
+استخدم الترامادول: No
+سهولة الحصول: Difficult
+آخر استخدام: More than one months ago
+التكرار: Not currently using
+الضغط الأكاديمي: Always
+القلق والاكتئاب: Always
+تأثير الضغط: No
+------------------------------
+
+الحالة رقم 49:
+العمر: 19.0
+الجنس: Female
+الكلية: Engineer
+الحالة الاجتماعية: Single
+السكن: Off campus alone/with friends
+الدخل: Middle
+مشاكل عائلية: Yes
+الحالة الوظيفية: Unemployed
+ألم مزمن: No
+سمع بالترامادول: Yes
+استخدم الترامادول: Yes
+سهولة الحصول: Difficult
+آخر استخدام: More than one months ago
+التكرار: Weekly
+الضغط الأكاديمي: Sometimes
+القلق والاكتئاب: Sometimes
+تأثير الضغط: Not applicable
+------------------------------
+
+الحالة رقم 50:
+العمر: 29.0
+الجنس: Female
+الكلية: Engineer
+الحالة الاجتماعية: Single
+السكن: On campus
+الدخل: Middle
+مشاكل عائلية: No
+الحالة الوظيفية: Employed part-time
+ألم مزمن: No
+سمع بالترامادول: Yes
+استخدم الترامادول: No
+سهولة الحصول: Great Difficult
+آخر استخدام: Less than one month
+التكرار: Monthly
+الضغط الأكاديمي: Always
+القلق والاكتئاب: Sometimes
+تأثير الضغط: Not applicable
+------------------------------
+
+الحالة رقم 51:
+العمر: 26.0
+الجنس: Female
+الكلية: Management
+الحالة الاجتماعية: Single
+السكن: On campus
+الدخل: Middle
+مشاكل عائلية: No
+الحالة الوظيفية: Unemployed
+ألم مزمن: No
+سمع بالترامادول: Yes
+استخدم الترامادول: No
+سهولة الحصول: Easily
+آخر استخدام: More than one months ago
+التكرار: Less than monthly
+الضغط الأكاديمي: Always
+القلق والاكتئاب: Never
+تأثير الضغط: No
+------------------------------
+
+الحالة رقم 52:
+العمر: 19.0
+الجنس: Female
+الكلية: Engineer
+الحالة الاجتماعية: Single
+السكن: Off campus with family
+الدخل: Middle
+مشاكل عائلية: No
+الحالة الوظيفية: Unemployed
+ألم مزمن: No
+سمع بالترامادول: Yes
+استخدم الترامادول: No
+سهولة الحصول: Difficult
+آخر استخدام: More than one months ago
+التكرار: Not currently using
+الضغط الأكاديمي: Sometimes
+القلق والاكتئاب: Always
+تأثير الضغط: No
+------------------------------
+
+الحالة رقم 53:
+العمر: 27.0
+الجنس: Male
+الكلية: Management
+الحالة الاجتماعية: Single
+السكن: On campus
+الدخل: Middle
+مشاكل عائلية: No
+الحالة الوظيفية: Unemployed
+ألم مزمن: No
+سمع بالترامادول: Yes
+استخدم الترامادول: Yes
+سهولة الحصول: Difficult
+آخر استخدام: More than one months ago
+التكرار: Weekly
+الضغط الأكاديمي: Sometimes
+القلق والاكتئاب: Always
+تأثير الضغط: No
+------------------------------
+
+الحالة رقم 54:
+العمر: 20.0
+الجنس: Male
+الكلية: Management
+الحالة الاجتماعية: Single
+السكن: Off campus with family
+الدخل: Low
+مشاكل عائلية: No
+الحالة الوظيفية: Unemployed
+ألم مزمن: No
+سمع بالترامادول: Yes
+استخدم الترامادول: Yes
+سهولة الحصول: Difficult
+آخر استخدام: More than one months ago
+التكرار: Not currently using
+الضغط الأكاديمي: Sometimes
+القلق والاكتئاب: Sometimes
+تأثير الضغط: Yes
+------------------------------
+
+الحالة رقم 55:
+العمر: 22.0
+الجنس: Male
+الكلية: Engineer
+الحالة الاجتماعية: Married
+السكن: Off campus with family
+الدخل: Middle
+مشاكل عائلية: No
+الحالة الوظيفية: Unemployed
+ألم مزمن: No
+سمع بالترامادول: Yes
+استخدم الترامادول: No
+سهولة الحصول: Difficult
+آخر استخدام: Less than one month
+التكرار: Daily
+الضغط الأكاديمي: Always
+القلق والاكتئاب: Always
+تأثير الضغط: Not applicable
+------------------------------
+
+الحالة رقم 56:
+العمر: 20.0
+الجنس: Male
+الكلية: Medicine
+الحالة الاجتماعية: Single
+السكن: On campus
+الدخل: Middle
+مشاكل عائلية: No
+الحالة الوظيفية: Unemployed
+ألم مزمن: No
+سمع بالترامادول: Yes
+استخدم الترامادول: No
+سهولة الحصول: Difficult
+آخر استخدام: More than one months ago
+التكرار: Less than monthly
+الضغط الأكاديمي: Always
+القلق والاكتئاب: Never
+تأثير الضغط: No
+------------------------------
+
+الحالة رقم 57:
+العمر: 27.0
+الجنس: Female
+الكلية: Engineer
+الحالة الاجتماعية: Single
+السكن: Off campus with family
+الدخل: Low
+مشاكل عائلية: Yes
+الحالة الوظيفية: Unemployed
+ألم مزمن: Yes
+سمع بالترامادول: Yes
+استخدم الترامادول: No
+سهولة الحصول: Difficult
+آخر استخدام: More than one months ago
+التكرار: Monthly
+الضغط الأكاديمي: Sometimes
+القلق والاكتئاب: Sometimes
+تأثير الضغط: Not applicable
+------------------------------
+
+الحالة رقم 58:
+العمر: 18.0
+الجنس: Female
+الكلية: Management
+الحالة الاجتماعية: Single
+السكن: On campus
+الدخل: Low
+مشاكل عائلية: Yes
+الحالة الوظيفية: Employed part-time
+ألم مزمن: No
+سمع بالترامادول: Yes
+استخدم الترامادول: Yes
+سهولة الحصول: Great Difficult
+آخر استخدام: Less than one month
+التكرار: Weekly
+الضغط الأكاديمي: Never
+القلق والاكتئاب: Never
+تأثير الضغط: No
+------------------------------
+
+الحالة رقم 59:
+العمر: 24.0
+الجنس: Male
+الكلية: Engineer
+الحالة الاجتماعية: Single
+السكن: Off campus with family
+الدخل: Low
+مشاكل عائلية: No
+الحالة الوظيفية: Unemployed
+ألم مزمن: No
+سمع بالترامادول: No
+استخدم الترامادول: No
+سهولة الحصول: Difficult
+آخر استخدام: Less than one month
+التكرار: Weekly
+الضغط الأكاديمي: Always
+القلق والاكتئاب: Always
+تأثير الضغط: No
+------------------------------
+
+الحالة رقم 60:
+العمر: 29.0
+الجنس: Female
+الكلية: Management
+الحالة الاجتماعية: Single
+السكن: Off campus alone/with friends
+الدخل: Low
+مشاكل عائلية: Yes
+الحالة الوظيفية: Unemployed
+ألم مزمن: No
+سمع بالترامادول: Yes
+استخدم الترامادول: No
+سهولة الحصول: Easily
+آخر استخدام: More than one months ago
+التكرار: Less than monthly
+الضغط الأكاديمي: Always
+القلق والاكتئاب: Always
+تأثير الضغط: No
+------------------------------
+
+الحالة رقم 61:
+العمر: 22.0
+الجنس: Female
+الكلية: Management
+الحالة الاجتماعية: Single
+السكن: On campus
+الدخل: Middle
+مشاكل عائلية: Yes
+الحالة الوظيفية: Unemployed
+ألم مزمن: No
+سمع بالترامادول: Yes
+استخدم الترامادول: No
+سهولة الحصول: Difficult
+آخر استخدام: More than one months ago
+التكرار: Less than monthly
+الضغط الأكاديمي: Always
+القلق والاكتئاب: Never
+تأثير الضغط: Yes
+------------------------------
+
+الحالة رقم 62:
+العمر: 28.0
+الجنس: Male
+الكلية: Engineer
+الحالة الاجتماعية: Single
+السكن: Off campus with family
+الدخل: Low
+مشاكل عائلية: No
+الحالة الوظيفية: Unemployed
+ألم مزمن: Yes
+سمع بالترامادول: Yes
+استخدم الترامادول: No
+سهولة الحصول: Difficult
+آخر استخدام: More than one months ago
+التكرار: Monthly
+الضغط الأكاديمي: Always
+القلق والاكتئاب: Never
+تأثير الضغط: No
+------------------------------
+
+الحالة رقم 63:
+العمر: 21.0
+الجنس: Male
+الكلية: Medicine
+الحالة الاجتماعية: Single
+السكن: On campus
+الدخل: Middle
+مشاكل عائلية: Yes
+الحالة الوظيفية: Employed full-time
+ألم مزمن: No
+سمع بالترامادول: Yes
+استخدم الترامادول: No
+سهولة الحصول: Difficult
+آخر استخدام: Less than one month
+التكرار: Daily
+الضغط الأكاديمي: Always
+القلق والاكتئاب: Sometimes
+تأثير الضغط: Yes
+------------------------------
+
+الحالة رقم 64:
+العمر: 20.0
+الجنس: Male
+الكلية: Management
+الحالة الاجتماعية: Single
+السكن: Off campus with family
+الدخل: Middle
+مشاكل عائلية: Yes
+الحالة الوظيفية: Employed full-time
+ألم مزمن: No
+سمع بالترامادول: Yes
+استخدم الترامادول: No
+سهولة الحصول: Difficult
+آخر استخدام: More than one months ago
+التكرار: Not currently using
+الضغط الأكاديمي: Sometimes
+القلق والاكتئاب: Always
+تأثير الضغط: Yes
+------------------------------
+
+الحالة رقم 65:
+العمر: 22.0
+الجنس: Female
+الكلية: Engineer
+الحالة الاجتماعية: Single
+السكن: Off campus with family
+الدخل: High
+مشاكل عائلية: No
+الحالة الوظيفية: Unemployed
+ألم مزمن: No
+سمع بالترامادول: Yes
+استخدم الترامادول: No
+سهولة الحصول: Great Difficult
+آخر استخدام: Less than one month
+التكرار: Not currently using
+الضغط الأكاديمي: Always
+القلق والاكتئاب: Never
+تأثير الضغط: No
+------------------------------
+
+الحالة رقم 66:
+العمر: 20.0
+الجنس: Male
+الكلية: Medicine
+الحالة الاجتماعية: Single
+السكن: Off campus with family
+الدخل: Middle
+مشاكل عائلية: Yes
+الحالة الوظيفية: Unemployed
+ألم مزمن: No
+سمع بالترامادول: Yes
+استخدم الترامادول: No
+سهولة الحصول: Easily
+آخر استخدام: More than one months ago
+التكرار: Monthly
+الضغط الأكاديمي: Sometimes
+القلق والاكتئاب: Sometimes
+تأثير الضغط: Yes
+------------------------------
+
+الحالة رقم 67:
+العمر: 27.0
+الجنس: Female
+الكلية: Management
+الحالة الاجتماعية: Single
+السكن: Off campus with family
+الدخل: Middle
+مشاكل عائلية: No
+الحالة الوظيفية: Unemployed
+ألم مزمن: No
+سمع بالترامادول: Yes
+استخدم الترامادول: No
+سهولة الحصول: Great Difficult
+آخر استخدام: Less than one month
+التكرار: Not currently using
+الضغط الأكاديمي: Always
+القلق والاكتئاب: Sometimes
+تأثير الضغط: Yes
+------------------------------
+
+الحالة رقم 68:
+العمر: 29.0
+الجنس: Male
+الكلية: Engineer
+الحالة الاجتماعية: Single
+السكن: Off campus with family
+الدخل: High
+مشاكل عائلية: No
+الحالة الوظيفية: Unemployed
+ألم مزمن: No
+سمع بالترامادول: Yes
+استخدم الترامادول: No
+سهولة الحصول: Easily
+آخر استخدام: More than one months ago
+التكرار: Daily
+الضغط الأكاديمي: Never
+القلق والاكتئاب: Always
+تأثير الضغط: Not applicable
+------------------------------
+
+الحالة رقم 69:
+العمر: 24.0
+الجنس: Female
+الكلية: Medicine
+الحالة الاجتماعية: Single
+السكن: On campus
+الدخل: Middle
+مشاكل عائلية: No
+الحالة الوظيفية: Employed part-time
+ألم مزمن: No
+سمع بالترامادول: Yes
+استخدم الترامادول: No
+سهولة الحصول: Easily
+آخر استخدام: Less than one month
+التكرار: Weekly
+الضغط الأكاديمي: Always
+القلق والاكتئاب: Never
+تأثير الضغط: Not applicable
+------------------------------
+
+الحالة رقم 70:
+العمر: 27.0
+الجنس: Male
+الكلية: Medicine
+الحالة الاجتماعية: Single
+السكن: Off campus with family
+الدخل: Middle
+مشاكل عائلية: No
+الحالة الوظيفية: Employed part-time
+ألم مزمن: Yes
+سمع بالترامادول: Yes
+استخدم الترامادول: No
+سهولة الحصول: Difficult
+آخر استخدام: More than one months ago
+التكرار: Less than monthly
+الضغط الأكاديمي: Sometimes
+القلق والاكتئاب: Always
+تأثير الضغط: Yes
+------------------------------
+
+الحالة رقم 71:
+العمر: 23.0
+الجنس: Female
+الكلية: Management
+الحالة الاجتماعية: Single
+السكن: On campus
+الدخل: Low
+مشاكل عائلية: No
+الحالة الوظيفية: Employed part-time
+ألم مزمن: No
+سمع بالترامادول: Yes
+استخدم الترامادول: Yes
+سهولة الحصول: Easily
+آخر استخدام: Less than one month
+التكرار: Not currently using
+الضغط الأكاديمي: Sometimes
+القلق والاكتئاب: Sometimes
+تأثير الضغط: No
+------------------------------
+
+الحالة رقم 72:
+العمر: 22.0
+الجنس: Male
+الكلية: Medicine
+الحالة الاجتماعية: Single
+السكن: Off campus with family
+الدخل: Middle
+مشاكل عائلية: No
+الحالة الوظيفية: Unemployed
+ألم مزمن: No
+سمع بالترامادول: No
+استخدم الترامادول: No
+سهولة الحصول: Easily
+آخر استخدام: More than one months ago
+التكرار: Weekly
+الضغط الأكاديمي: Sometimes
+القلق والاكتئاب: Never
+تأثير الضغط: Yes
+------------------------------
+
+الحالة رقم 73:
+العمر: 29.0
+الجنس: Male
+الكلية: Medicine
+الحالة الاجتماعية: Married
+السكن: Off campus with family
+الدخل: Low
+مشاكل عائلية: No
+الحالة الوظيفية: Employed part-time
+ألم مزمن: No
+سمع بالترامادول: Yes
+استخدم الترامادول: No
+سهولة الحصول: Difficult
+آخر استخدام: More than one months ago
+التكرار: Less than monthly
+الضغط الأكاديمي: Sometimes
+القلق والاكتئاب: Sometimes
+تأثير الضغط: No
+------------------------------
+
+الحالة رقم 74:
+العمر: 26.0
+الجنس: Male
+الكلية: Management
+الحالة الاجتماعية: Single
+السكن: On campus
+الدخل: High
+مشاكل عائلية: No
+الحالة الوظيفية: Employed full-time
+ألم مزمن: No
+سمع بالترامادول: Yes
+استخدم الترامادول: Yes
+سهولة الحصول: Easily
+آخر استخدام: More than one months ago
+التكرار: Not currently using
+الضغط الأكاديمي: Sometimes
+القلق والاكتئاب: Always
+تأثير الضغط: No
+------------------------------
+
+الحالة رقم 75:
+العمر: 22.0
+الجنس: Male
+الكلية: Management
+الحالة الاجتماعية: Married
+السكن: Off campus alone/with friends
+الدخل: Middle
+مشاكل عائلية: No
+الحالة الوظيفية: Unemployed
+ألم مزمن: No
+سمع بالترامادول: Yes
+استخدم الترامادول: No
+سهولة الحصول: Great Difficult
+آخر استخدام: Less than one month
+التكرار: Not currently using
+الضغط الأكاديمي: Sometimes
+القلق والاكتئاب: Always
+تأثير الضغط: No
+------------------------------
+
+الحالة رقم 76:
+العمر: 25.0
+الجنس: Male
+الكلية: Engineer
+الحالة الاجتماعية: Married
+السكن: Off campus with family
+الدخل: Middle
+مشاكل عائلية: No
+الحالة الوظيفية: Unemployed
+ألم مزمن: No
+سمع بالترامادول: Yes
+استخدم الترامادول: No
+سهولة الحصول: Difficult
+آخر استخدام: Less than one month
+التكرار: Monthly
+الضغط الأكاديمي: Sometimes
+القلق والاكتئاب: Sometimes
+تأثير الضغط: No
+------------------------------
+
+الحالة رقم 77:
+العمر: 19.0
+الجنس: Male
+الكلية: Medicine
+الحالة الاجتماعية: Single
+السكن: Off campus with family
+الدخل: Low
+مشاكل عائلية: No
+الحالة الوظيفية: Unemployed
+ألم مزمن: No
+سمع بالترامادول: Yes
+استخدم الترامادول: No
+سهولة الحصول: Difficult
+آخر استخدام: More than one months ago
+التكرار: Daily
+الضغط الأكاديمي: Always
+القلق والاكتئاب: Sometimes
+تأثير الضغط: No
+------------------------------
+
+الحالة رقم 78:
+العمر: 25.0
+الجنس: Male
+الكلية: Management
+الحالة الاجتماعية: Single
+السكن: On campus
+الدخل: Low
+مشاكل عائلية: No
+الحالة الوظيفية: Unemployed
+ألم مزمن: No
+سمع بالترامادول: Yes
+استخدم الترامادول: No
+سهولة الحصول: Easily
+آخر استخدام: More than one months ago
+التكرار: Not currently using
+الضغط الأكاديمي: Always
+القلق والاكتئاب: Never
+تأثير الضغط: No
+------------------------------
+
+الحالة رقم 79:
+العمر: 24.0
+الجنس: Male
+الكلية: Medicine
+الحالة الاجتماعية: Single
+السكن: On campus
+الدخل: Middle
+مشاكل عائلية: No
+الحالة الوظيفية: Employed part-time
+ألم مزمن: No
+سمع بالترامادول: Yes
+استخدم الترامادول: No
+سهولة الحصول: Great Difficult
+آخر استخدام: More than one months ago
+التكرار: Not currently using
+الضغط الأكاديمي: Always
+القلق والاكتئاب: Sometimes
+تأثير الضغط: No
+------------------------------
+
+الحالة رقم 80:
+العمر: 27.0
+الجنس: Female
+الكلية: Engineer
+الحالة الاجتماعية: Married
+السكن: Off campus with family
+الدخل: Low
+مشاكل عائلية: No
+الحالة الوظيفية: Employed part-time
+ألم مزمن: No
+سمع بالترامادول: Yes
+استخدم الترامادول: No
+سهولة الحصول: Easily
+آخر استخدام: More than one months ago
+التكرار: Weekly
+الضغط الأكاديمي: Always
+القلق والاكتئاب: Sometimes
+تأثير الضغط: Yes
+------------------------------
+
+الحالة رقم 81:
+العمر: 21.0
+الجنس: Male
+الكلية: Management
+الحالة الاجتماعية: Single
+السكن: Off campus alone/with friends
+الدخل: High
+مشاكل عائلية: No
+الحالة الوظيفية: Unemployed
+ألم مزمن: No
+سمع بالترامادول: Yes
+استخدم الترامادول: Yes
+سهولة الحصول: Easily
+آخر استخدام: Less than one month
+التكرار: Monthly
+الضغط الأكاديمي: Sometimes
+القلق والاكتئاب: Sometimes
+تأثير الضغط: Yes
+------------------------------
+
+الحالة رقم 82:
+العمر: 24.0
+الجنس: Male
+الكلية: Medicine
+الحالة الاجتماعية: Married
+السكن: On campus
+الدخل: Low
+مشاكل عائلية: No
+الحالة الوظيفية: Employed part-time
+ألم مزمن: No
+سمع بالترامادول: Yes
+استخدم الترامادول: No
+سهولة الحصول: Difficult
+آخر استخدام: Less than one month
+التكرار: Less than monthly
+الضغط الأكاديمي: Always
+القلق والاكتئاب: Never
+تأثير الضغط: Yes
+------------------------------
+
+الحالة رقم 83:
+العمر: 20.0
+الجنس: Male
+الكلية: Management
+الحالة الاجتماعية: Single
+السكن: Off campus alone/with friends
+الدخل: Middle
+مشاكل عائلية: No
+الحالة الوظيفية: Employed full-time
+ألم مزمن: No
+سمع بالترامادول: Yes
+استخدم الترامادول: No
+سهولة الحصول: Difficult
+آخر استخدام: More than one months ago
+التكرار: Monthly
+الضغط الأكاديمي: Always
+القلق والاكتئاب: Always
+تأثير الضغط: No
+------------------------------
+
+الحالة رقم 84:
+العمر: 24.0
+الجنس: Male
+الكلية: Management
+الحالة الاجتماعية: Single
+السكن: On campus
+الدخل: Middle
+مشاكل عائلية: Yes
+الحالة الوظيفية: Unemployed
+ألم مزمن: No
+سمع بالترامادول: Yes
+استخدم الترامادول: No
+سهولة الحصول: Easily
+آخر استخدام: More than one months ago
+التكرار: Not currently using
+الضغط الأكاديمي: Always
+القلق والاكتئاب: Never
+تأثير الضغط: No
+------------------------------
+
+الحالة رقم 85:
+العمر: 27.0
+الجنس: Female
+الكلية: Engineer
+الحالة الاجتماعية: Single
+السكن: On campus
+الدخل: High
+مشاكل عائلية: No
+الحالة الوظيفية: Unemployed
+ألم مزمن: No
+سمع بالترامادول: Yes
+استخدم الترامادول: No
+سهولة الحصول: Great Difficult
+آخر استخدام: More than one months ago
+التكرار: Weekly
+الضغط الأكاديمي: Always
+القلق والاكتئاب: Never
+تأثير الضغط: Not applicable
+------------------------------
+
+الحالة رقم 86:
+العمر: 25.0
+الجنس: Male
+الكلية: Medicine
+الحالة الاجتماعية: Married
+السكن: Off campus alone/with friends
+الدخل: Low
+مشاكل عائلية: No
+الحالة الوظيفية: Unemployed
+ألم مزمن: No
+سمع بالترامادول: Yes
+استخدم الترامادول: No
+سهولة الحصول: Difficult
+آخر استخدام: Less than one month
+التكرار: Less than monthly
+الضغط الأكاديمي: Sometimes
+القلق والاكتئاب: Sometimes
+تأثير الضغط: Not applicable
+------------------------------
+
+الحالة رقم 87:
+العمر: 18.0
+الجنس: Male
+الكلية: Engineer
+الحالة الاجتماعية: Married
+السكن: Off campus with family
+الدخل: Low
+مشاكل عائلية: Yes
+الحالة الوظيفية: Employed part-time
+ألم مزمن: No
+سمع بالترامادول: Yes
+استخدم الترامادول: Yes
+سهولة الحصول: Difficult
+آخر استخدام: More than one months ago
+التكرار: Less than monthly
+الضغط الأكاديمي: Sometimes
+القلق والاكتئاب: Never
+تأثير الضغط: No
+------------------------------
+
+الحالة رقم 88:
+العمر: 27.0
+الجنس: Male
+الكلية: Medicine
+الحالة الاجتماعية: Single
+السكن: On campus
+الدخل: Middle
+مشاكل عائلية: No
+الحالة الوظيفية: Unemployed
+ألم مزمن: No
+سمع بالترامادول: No
+استخدم الترامادول: No
+سهولة الحصول: Difficult
+آخر استخدام: Less than one month
+التكرار: Less than monthly
+الضغط الأكاديمي: Sometimes
+القلق والاكتئاب: Always
+تأثير الضغط: Yes
+------------------------------
+
+الحالة رقم 89:
+العمر: 24.0
+الجنس: Male
+الكلية: Medicine
+الحالة الاجتماعية: Single
+السكن: Off campus with family
+الدخل: Low
+مشاكل عائلية: No
+الحالة الوظيفية: Employed full-time
+ألم مزمن: No
+سمع بالترامادول: Yes
+استخدم الترامادول: No
+سهولة الحصول: Great Difficult
+آخر استخدام: More than one months ago
+التكرار: Not currently using
+الضغط الأكاديمي: Sometimes
+القلق والاكتئاب: Sometimes
+تأثير الضغط: Not applicable
+------------------------------
+
+الحالة رقم 90:
+العمر: 25.0
+الجنس: Male
+الكلية: Engineer
+الحالة الاجتماعية: Married
+السكن: Off campus with family
+الدخل: Middle
+مشاكل عائلية: No
+الحالة الوظيفية: Unemployed
+ألم مزمن: No
+سمع بالترامادول: No
+استخدم الترامادول: Yes
+سهولة الحصول: Difficult
+آخر استخدام: More than one months ago
+التكرار: Monthly
+الضغط الأكاديمي: Sometimes
+القلق والاكتئاب: Sometimes
+تأثير الضغط: Yes
+------------------------------
+
+الحالة رقم 91:
+العمر: 29.0
+الجنس: Female
+الكلية: Medicine
+الحالة الاجتماعية: Single
+السكن: Off campus alone/with friends
+الدخل: Middle
+مشاكل عائلية: Yes
+الحالة الوظيفية: Unemployed
+ألم مزمن: No
+سمع بالترامادول: Yes
+استخدم الترامادول: Yes
+سهولة الحصول: Easily
+آخر استخدام: Less than one month
+التكرار: Not currently using
+الضغط الأكاديمي: Always
+القلق والاكتئاب: Always
+تأثير الضغط: Yes
+------------------------------
+
+الحالة رقم 92:
+العمر: 20.0
+الجنس: Male
+الكلية: Management
+الحالة الاجتماعية: Single
+السكن: Off campus alone/with friends
+الدخل: Middle
+مشاكل عائلية: No
+الحالة الوظيفية: Unemployed
+ألم مزمن: No
+سمع بالترامادول: Yes
+استخدم الترامادول: No
+سهولة الحصول: Easily
+آخر استخدام: More than one months ago
+التكرار: Weekly
+الضغط الأكاديمي: Sometimes
+القلق والاكتئاب: Always
+تأثير الضغط: No
+------------------------------
+
+الحالة رقم 93:
+العمر: 23.0
+الجنس: Female
+الكلية: Management
+الحالة الاجتماعية: Married
+السكن: Off campus with family
+الدخل: Middle
+مشاكل عائلية: No
+الحالة الوظيفية: Employed full-time
+ألم مزمن: No
+سمع بالترامادول: Yes
+استخدم الترامادول: Yes
+سهولة الحصول: Easily
+آخر استخدام: More than one months ago
+التكرار: Daily
+الضغط الأكاديمي: Sometimes
+القلق والاكتئاب: Sometimes
+تأثير الضغط: Not applicable
+------------------------------
+
+الحالة رقم 94:
+العمر: 25.0
+الجنس: Female
+الكلية: Management
+الحالة الاجتماعية: Single
+السكن: Off campus with family
+الدخل: Middle
+مشاكل عائلية: Yes
+الحالة الوظيفية: Unemployed
+ألم مزمن: Yes
+سمع بالترامادول: Yes
+استخدم الترامادول: No
+سهولة الحصول: Easily
+آخر استخدام: Less than one month
+التكرار: Weekly
+الضغط الأكاديمي: Always
+القلق والاكتئاب: Sometimes
+تأثير الضغط: No
+------------------------------
+
+الحالة رقم 95:
+العمر: 18.0
+الجنس: Male
+الكلية: Management
+الحالة الاجتماعية: Single
+السكن: Off campus with family
+الدخل: Middle
+مشاكل عائلية: Yes
+الحالة الوظيفية: Employed part-time
+ألم مزمن: No
+سمع بالترامادول: Yes
+استخدم الترامادول: No
+سهولة الحصول: Easily
+آخر استخدام: More than one months ago
+التكرار: Monthly
+الضغط الأكاديمي: Never
+القلق والاكتئاب: Sometimes
+تأثير الضغط: No
+------------------------------
+
+الحالة رقم 96:
+العمر: 28.0
+الجنس: Female
+الكلية: Engineer
+الحالة الاجتماعية: Single
+السكن: On campus
+الدخل: Middle
+مشاكل عائلية: No
+الحالة الوظيفية: Unemployed
+ألم مزمن: No
+سمع بالترامادول: Yes
+استخدم الترامادول: No
+سهولة الحصول: Great Difficult
+آخر استخدام: More than one months ago
+التكرار: Less than monthly
+الضغط الأكاديمي: Always
+القلق والاكتئاب: Always
+تأثير الضغط: No
+------------------------------
+
+الحالة رقم 97:
+العمر: 21.0
+الجنس: Female
+الكلية: Management
+الحالة الاجتماعية: Single
+السكن: On campus
+الدخل: Low
+مشاكل عائلية: No
+الحالة الوظيفية: Unemployed
+ألم مزمن: No
+سمع بالترامادول: Yes
+استخدم الترامادول: Yes
+سهولة الحصول: Difficult
+آخر استخدام: More than one months ago
+التكرار: Weekly
+الضغط الأكاديمي: Sometimes
+القلق والاكتئاب: Sometimes
+تأثير الضغط: Not applicable
+------------------------------
+
+الحالة رقم 98:
+العمر: 21.0
+الجنس: Male
+الكلية: Engineer
+الحالة الاجتماعية: Single
+السكن: On campus
+الدخل: Middle
+مشاكل عائلية: No
+الحالة الوظيفية: Unemployed
+ألم مزمن: No
+سمع بالترامادول: Yes
+استخدم الترامادول: No
+سهولة الحصول: Easily
+آخر استخدام: More than one months ago
+التكرار: Daily
+الضغط الأكاديمي: Always
+القلق والاكتئاب: Never
+تأثير الضغط: Not applicable
+------------------------------
+
+الحالة رقم 99:
+العمر: 22.0
+الجنس: Female
+الكلية: Medicine
+الحالة الاجتماعية: Single
+السكن: On campus
+الدخل: Low
+مشاكل عائلية: Yes
+الحالة الوظيفية: Employed full-time
+ألم مزمن: No
+سمع بالترامادول: Yes
+استخدم الترامادول: No
+سهولة الحصول: Easily
+آخر استخدام: More than one months ago
+التكرار: Less than monthly
+الضغط الأكاديمي: Always
+القلق والاكتئاب: Sometimes
+تأثير الضغط: Yes
+------------------------------
+
+الحالة رقم 100:
+العمر: 21.0
+الجنس: Male
+الكلية: Engineer
+الحالة الاجتماعية: Single
+السكن: Off campus alone/with friends
+الدخل: High
+مشاكل عائلية: Yes
+الحالة الوظيفية: Unemployed
+ألم مزمن: No
+سمع بالترامادول: Yes
+استخدم الترامادول: No
+سهولة الحصول: Difficult
+آخر استخدام: Less than one month
+التكرار: Daily
+الضغط الأكاديمي: Sometimes
+القلق والاكتئاب: Sometimes
+تأثير الضغط: No
+------------------------------
+

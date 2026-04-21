@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>المنهجية البحثية — HNAN Research</title>
+    <meta name="description" content="منهجية البحث: التصميم الوصفي المقطعي، أدوات الدراسة، طريقة أخذ العينة — دراسة الترامادول">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800;900&family=Tajawal:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <style>
+        :root {
+            --royal: #1E3A8A; --royal-deep: #152e6e; --royal-light: #2c4fa8;
+            --royal-glow: #3b63c7; --white: #FFFFFF; --off-white: #F9FAFB;
+            --light-gray: #F1F5F9; --mid-gray: #E2E8F0; --border: #CBD5E1;
+            --text-gray: #64748B; --text-dark: #1E293B;
+            --gold: #D4AF37; --gold-light: #E8CD6D; --gold-dim: #B8941F;
+            --success: #10B981; --danger: #EF4444; --warning: #F59E0B; --info: #3B82F6;
+            --shadow-sm: 0 1px 3px rgba(30,58,138,0.06);
+            --shadow-md: 0 4px 20px rgba(30,58,138,0.08);
+            --shadow-lg: 0 12px 40px rgba(30,58,138,0.12);
+            --radius-sm: 10px; --radius-md: 16px; --radius-lg: 24px; --radius-xl: 32px;
+        }
+        *,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+        html{scroll-behavior:smooth;scroll-padding-top:80px}
+        body{font-family:'Cairo',sans-serif;background:var(--off-white);color:var(--text-dark);overflow-x:hidden;-webkit-font-smoothing:antialiased;line-height:1.7}
+        h1,h2,h3,h4,h5,h6{font-family:'Tajawal',sans-serif;line-height:1.3}
+
+        #reading-progress{position:fixed;top:0;right:0;width:0%;height:3px;background:linear-gradient(90deg,var(--royal),var(--gold),var(--royal-glow));z-index:9999;transition:width .1s linear}
+
+        .main-nav{position:sticky;top:0;z-index:100;background:rgba(255,255,255,.88);backdrop-filter:blur(24px) saturate(180%);border-bottom:1px solid rgba(30,58,138,.06);transition:all .3s ease}
+        .main-nav.scrolled{box-shadow:0 4px 30px rgba(30,58,138,.08);background:rgba(255,255,255,.95)}
+        .nav-inner{max-width:1280px;margin:0 auto;padding:0 32px;display:flex;justify-content:space-between;align-items:center;height:72px}
+        .nav-brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+        .nav-brand-icon{width:40px;height:40px;background:var(--royal);border-radius:var(--radius-sm);display:flex;align-items:center;justify-content:center;color:var(--gold);font-size:1rem;box-shadow:0 2px 10px rgba(30,58,138,.2)}
+        .nav-brand-text{font-family:'Tajawal';font-weight:900;font-size:1.1rem;color:var(--royal);letter-spacing:1px}
+        .nav-brand-sub{display:block;font-size:.6rem;font-weight:500;color:var(--text-gray);letter-spacing:2px}
+        .nav-links{display:flex;gap:8px;list-style:none;align-items:center}
+        .nav-links a{color:var(--text-gray);text-decoration:none;font-weight:600;font-size:.85rem;padding:8px 16px;border-radius:8px;transition:all .3s ease}
+        .nav-links a:hover,.nav-links a.active{color:var(--royal);background:rgba(30,58,138,.06)}
+        .nav-back{display:inline-flex;align-items:center;gap:8px;padding:10px 20px;background:var(--royal);color:var(--white);font-weight:700;font-size:.82rem;border:none;border-radius:10px;cursor:pointer;text-decoration:none;transition:all .3s ease;box-shadow:0 2px 12px rgba(30,58,138,.2)}
+        .nav-back:hover{background:var(--royal-light);transform:translateY(-1px)}
+        .mobile-toggle{display:none;background:none;border:none;color:var(--royal);font-size:1.3rem;cursor:pointer;width:44px;height:44px;border-radius:10px}
+        .mobile-menu{position:fixed;inset:0;z-index:200;background:var(--royal);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:20px;transform:translateX(100%);transition:transform .4s cubic-bezier(.4,0,.2,1)}
+        .mobile-menu.open{transform:translateX(0)}
+        .mobile-menu a{color:var(--white);text-decoration:none;font-size:1.2rem;font-weight:700;padding:12px 24px;border-radius:10px;transition:all .3s}
+        .mobile-menu a:hover{background:rgba(255,255,255,.1);color:var(--gold)}
+        .mobile-close{position:absolute;top:20px;left:20px;background:rgba(255,255,255,.1);border:none;color:var(--white);font-size:1.4rem;cursor:pointer;width:48px;height:48px;border-radius:12px;display:flex;align-items:center;justify-content:center}
+        @media(max-width:968px){.nav-links,.nav-back{display:none}.mobile-toggle{display:flex;align-items:center;justify-content:center}}
+
+        .page-hero{background:linear-gradient(135deg,var(--royal) 0%,var(--royal-deep) 100%);padding:80px 32px 100px;text-align:center;position:relative;overflow:hidden}
+        .page-hero::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at 30% 50%,rgba(59,99,199,.3) 0%,transparent 60%),radial-gradient(ellipse at 70% 30%,rgba(212,175,55,.08) 0%,transparent 50%)}
+        .page-hero::after{content:'';position:absolute;inset:0;opacity:.03;background-image:linear-gradient(rgba(255,255,255,.5) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.5) 1px,transparent 1px);background-size:60px 60px}
+        .page-hero-inner{position:relative;z-index:2;max-width:800px;margin:0 auto}
+        .page-hero-badge{display:inline-flex;align-items:center;gap:10px;padding:10px 24px;border-radius:50px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.12);margin-bottom:24px;animation:fadeUp .7s ease .2s both}
+        .page-hero-badge i{color:var(--gold)}
+        .page-hero-badge span{color:rgba(255,255,255,.8);font-size:.78rem;font-weight:600;letter-spacing:3px;text-transform:uppercase}
+        .page-hero h1{color:var(--white);font-size:clamp(1.8rem,4vw,3rem);font-weight:900;margin-bottom:12px;animation:fadeUp .7s ease .4s both}
+        .page-hero h1 .gold{color:var(--gold)}
+        .page-hero-en{color:rgba(255,255,255,.45);font-size:.9rem;direction:ltr;font-style:italic;margin-bottom:16px;animation:fadeUp .7s ease .55s both}
+        .page-hero p{color:rgba(255,255,255,.55);font-size:.95rem;max-width:600px;margin:0 auto;animation:fadeUp .7s ease .7s both}
+        @keyframes fadeUp{from{opacity:0;transform:translateY(25px)}to{opacity:1;transform:translateY(0)}}
+
+        .content{max-width:960px;margin:0 auto;padding:60px 32px 100px}
+
+        /* ═══ METHODOLOGY FLOW ═══ */
+        .method-flow{display:flex;flex-direction:column;gap:0;position:relative}
+        .method-flow::before{content:'';position:absolute;top:0;right:32px;width:3px;height:100%;background:linear-gradient(to bottom,var(--royal),var(--gold),var(--royal-glow));border-radius:2px;opacity:.15}
+
+        .method-step{display:flex;gap:24px;position:relative;padding-bottom:40px}
+        .method-step:last-child{padding-bottom:0}
+
+        .method-step-marker{display:flex;flex-direction:column;align-items:center;min-width:64px}
+        .method-step-num{width:64px;height:64px;border-radius:18px;display:flex;align-items:center;justify-content:center;font-family:'Tajawal';font-size:1.4rem;font-weight:900;color:var(--white);background:var(--royal);box-shadow:0 4px 16px rgba(30,58,138,.2);position:relative;z-index:2;transition:all .4s ease}
+        .method-step:hover .method-step-num{transform:scale(1.08) rotate(-3deg);box-shadow:0 6px 24px rgba(30,58,138,.3)}
+        .method-step-num.gold{background:linear-gradient(135deg,var(--gold-dim),var(--gold))}
+        .method-step-num.green{background:var(--success)}
+        .method-step-num.blue{background:var(--info)}
+        .method-step-num.purple{background:#8B5CF6}
+        .method-step-num.red{background:var(--danger)}
+        .method-step-num.teal{background:#0D9488}
+
+        .method-step-card{flex:1;background:var(--white);border-radius:var(--radius-lg);border:1px solid rgba(30,58,138,.06);padding:28px 32px;box-shadow:var(--shadow-sm);transition:all .4s ease}
+        .method-step:hover .method-step-card{box-shadow:var(--shadow-md);transform:translateY(-3px)}
+
+        .method-step-label{display:flex;align-items:center;gap:12px;margin-bottom:12px;flex-wrap:wrap}
+        .method-step-title-ar{font-family:'Tajawal';font-size:1.2rem;font-weight:800;color:var(--text-dark)}
+        .method-step-title-en{font-size:.72rem;color:var(--text-gray);font-weight:500;direction:ltr;padding:3px 10px;background:var(--light-gray);border-radius:6px}
+
+        .method-step-body{color:var(--text-gray);font-size:.9rem;line-height:1.9}
+        .method-step-body p{margin-bottom:12px}
+        .method-step-body p:last-child{margin-bottom:0}
+
+        .method-tag{display:inline-flex;align-items:center;gap:6px;padding:5px 14px;border-radius:8px;font-size:.75rem;font-weight:700;margin:2px}
+        .method-tag.royal{background:rgba(30,58,138,.06);color:var(--royal)}
+        .method-tag.gold{background:rgba(212,175,55,.08);color:var(--gold-dim)}
+        .method-tag.green{background:rgba(16,185,129,.08);color:var(--success)}
+        .method-tag.blue{background:rgba(59,130,246,.06);color:var(--info)}
+
+        .method-detail-box{background:var(--light-gray);border-radius:12px;padding:20px 24px;margin-top:16px;border-right:4px solid var(--royal)}
+        .method-detail-box.gold-border{border-right-color:var(--gold)}
+        .method-detail-box h4{font-family:'Tajawal';font-size:.95rem;font-weight:800;color:var(--text-dark);margin-bottom:8px;display:flex;align-items:center;gap:8px}
+        .method-detail-box ul{list-style:none;padding:0}
+        .method-detail-box ul li{padding:6px 0;font-size:.85rem;color:var(--text-gray);display:flex;align-items:flex-start;gap:10px}
+        .method-detail-box ul li::before{content:'◆';color:var(--royal);font-size:.5rem;margin-top:7px;min-width:10px}
+
+        /* ═══ FORMULA BOX ═══ */
+        .formula-box{background:var(--white);border:2px solid rgba(30,58,138,.08);border-radius:var(--radius-md);padding:24px;text-align:center;margin-top:16px}
+        .formula-box .formula{font-family:'Courier New',monospace;font-size:1.1rem;font-weight:700;color:var(--royal);padding:12px;background:var(--light-gray);border-radius:10px;direction:ltr;margin-bottom:10px}
+        .formula-box .formula-desc{font-size:.8rem;color:var(--text-gray)}
+
+        /* ═══ ETHICAL BADGE ═══ */
+        .ethical-badges{display:flex;flex-wrap:wrap;gap:12px;margin-top:16px}
+        .ethical-badge{display:flex;align-items:center;gap:10px;padding:12px 18px;background:rgba(16,185,129,.06);border:1px solid rgba(16,185,129,.15);border-radius:12px;font-size:.82rem;font-weight:600;color:var(--success)}
+        .ethical-badge i{font-size:1rem}
+
+        .main-footer{background:var(--royal-deep);color:var(--white);padding:50px 32px 24px;text-align:center}
+        .footer-brand{display:inline-flex;align-items:center;gap:10px;margin-bottom:12px}
+        .footer-brand-icon{width:36px;height:36px;background:rgba(255,255,255,.1);border-radius:10px;display:flex;align-items:center;justify-content:center;color:var(--gold);font-size:.9rem}
+        .footer-brand-text{font-family:'Tajawal';font-weight:900;font-size:1.2rem;color:var(--white);letter-spacing:2px}
+        .footer-desc{color:rgba(255,255,255,.4);font-size:.85rem;max-width:500px;margin:0 auto 24px}
+        .footer-divider{width:100%;max-width:300px;height:1px;background:rgba(255,255,255,.08);margin:0 auto 16px}
+        .footer-copy{color:rgba(255,255,255,.25);font-size:.72rem;letter-spacing:1px}
+
+        #scroll-top{position:fixed;bottom:28px;left:28px;width:48px;height:48px;background:var(--royal);color:var(--white);border:none;border-radius:14px;font-size:1rem;cursor:pointer;z-index:90;display:flex;align-items:center;justify-content:center;opacity:0;transform:translateY(20px);transition:all .3s ease;box-shadow:0 4px 20px rgba(30,58,138,.3)}
+        #scroll-top.visible{opacity:1;transform:translateY(0)}
+        #scroll-top:hover{background:var(--royal-light);transform:translateY(-3px)}
+
+        .reveal{opacity:0;transform:translateY(30px);transition:all .7s cubic-bezier(.4,0,.2,1)}
+        .reveal.active{opacity:1;transform:translateY(0)}
+
+        @media(max-width:768px){
+            .content{padding:40px 16px 80px}
+            .method-step{flex-direction:column;gap:16px}
+            .method-flow::before{display:none}
+            .method-step-marker{flex-direction:row;min-width:auto}
+            .page-hero{padding:60px 20px 80px}
+        }
+    </style>
+</head>
+<body>
+    <div id="reading-progress"></div>
+
+    <header class="main-nav" id="main-nav">
+        <nav class="nav-inner">
+            <a href="index.html" class="nav-brand">
+                <div class="nav-brand-icon"><i class="fa-solid fa-flask-vial"></i></div>
+                <div><span class="nav-brand-text">HNAN</span><span class="nav-brand-sub">Research Dashboard</span></div>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html">الرئيسية</a></li>
+                <li><a href="questionnaire.html">الاستبيان</a></li>
+                <li><a href="methodology.html" class="active">المنهجية</a></li>
+                <li><a href="statistics.html">التحليل الإحصائي</a></li>
+                <li><a href="references.html">المراجع</a></li>
+                <li><a href="researcher.html">الباحثة</a></li>
+            </ul>
+            <a href="index.html" class="nav-back"><i class="fa-solid fa-chart-column"></i> لوحة البيانات</a>
+            <button class="mobile-toggle" id="mobile-toggle" aria-label="القائمة"><i class="fa-solid fa-bars"></i></button>
+        </nav>
+    </header>
+    <div class="mobile-menu" id="mobile-menu">
+        <button class="mobile-close" id="mobile-close"><i class="fa-solid fa-xmark"></i></button>
+        <a href="index.html">الرئيسية</a><a href="questionnaire.html">الاستبيان</a>
+        <a href="methodology.html">المنهجية</a><a href="statistics.html">التحليل الإحصائي</a>
+        <a href="references.html">المراجع</a><a href="researcher.html">الباحثة</a>
+    </div>
+
+    <main>
+        <section class="page-hero">
+            <div class="page-hero-inner">
+                <div class="page-hero-badge"><i class="fa-solid fa-compass-drafting"></i><span>Research Methodology</span></div>
+                <h1>المنهجية <span class="gold">البحثية</span></h1>
+                <p class="page-hero-en">Study Design, Tools, and Sampling Framework</p>
+                <p>الإطار المنهجي الشامل للدراسة الميدانية: التصميم البحثي، مجتمع وعينة الدراسة، أدوات جمع البيانات، والأساليب الإحصائية المستخدمة</p>
+            </div>
+        </section>
+
+        <div class="content">
+            <div class="method-flow">
+
+                <!-- Step 1: Study Design -->
+                <div class="method-step reveal">
+                    <div class="method-step-marker"><div class="method-step-num">1</div></div>
+                    <div class="method-step-card">
+                        <div class="method-step-label">
+                            <span class="method-step-title-ar">تصميم الدراسة</span>
+                            <span class="method-step-title-en">Study Design</span>
+                        </div>
+                        <div class="method-step-body">
+                            <p>تعتمد هذه الدراسة على <strong>المنهج الوصفي المقطعي (Cross-Sectional Descriptive Study)</strong>، وهو المنهج الأنسب لدراسة مدى انتشار ظاهرة معينة في نقطة زمنية محددة.</p>
+                            <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:12px">
+                                <span class="method-tag royal"><i class="fa-solid fa-clipboard-check"></i> وصفي مقطعي</span>
+                                <span class="method-tag gold"><i class="fa-solid fa-clock"></i> نقطة زمنية محددة</span>
+                                <span class="method-tag green"><i class="fa-solid fa-chart-bar"></i> كمّي</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Step 2: Study Population -->
+                <div class="method-step reveal">
+                    <div class="method-step-marker"><div class="method-step-num gold">2</div></div>
+                    <div class="method-step-card">
+                        <div class="method-step-label">
+                            <span class="method-step-title-ar">مجتمع الدراسة</span>
+                            <span class="method-step-title-en">Study Population</span>
+                        </div>
+                        <div class="method-step-body">
+                            <p>يتكون مجتمع الدراسة من <strong>جميع طلاب الجامعات في مدينة عدن</strong> المسجلين في الفصل الدراسي الحالي (2025-2026).</p>
+                            <div class="method-detail-box">
+                                <h4><i class="fa-solid fa-building-columns"></i> الكليات المشمولة</h4>
+                                <ul>
+                                    <li>كلية الطب — 385 طالب/ة</li>
+                                    <li>كلية الإدارة والعلوم التجارية — 305 طالب/ة</li>
+                                    <li>كلية الهندسة — 229 طالب/ة</li>
+                                </ul>
+                            </div>
+                            <p style="margin-top:14px"><strong>إجمالي مجتمع الدراسة:</strong> 919 طالب وطالبة في 3 كليات</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Step 3: Sampling -->
+                <div class="method-step reveal">
+                    <div class="method-step-marker"><div class="method-step-num green">3</div></div>
+                    <div class="method-step-card">
+                        <div class="method-step-label">
+                            <span class="method-step-title-ar">أسلوب أخذ العينة</span>
+                            <span class="method-step-title-en">Sampling Method</span>
+                        </div>
+                        <div class="method-step-body">
+                            <p>تم استخدام أسلوب <strong>العينة الطبقية التناسبية (Proportional Stratified Random Sampling)</strong> لضمان تمثيل عادل لكل كلية حسب حجمها النسبي.</p>
+                            <div class="formula-box">
+                                <div class="formula">n<sub>i</sub> = (N<sub>i</sub> ÷ N) × n</div>
+                                <div class="formula-desc">حيث n<sub>i</sub> = حجم عينة الكلية، N<sub>i</sub> = عدد طلاب الكلية، N = المجتمع الكلي (919)، n = حجم العينة (100)</div>
+                            </div>
+                            <div class="method-detail-box gold-border" style="margin-top:16px">
+                                <h4><i class="fa-solid fa-calculator"></i> توزيع العينة النهائي</h4>
+                                <ul>
+                                    <li>كلية الطب: (385 ÷ 919) × 100 = <strong>42 طالب</strong></li>
+                                    <li>كلية الإدارة: (305 ÷ 919) × 100 = <strong>33 طالب</strong></li>
+                                    <li>كلية الهندسة: (229 ÷ 919) × 100 = <strong>25 طالب</strong></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Step 4: Data Collection -->
+                <div class="method-step reveal">
+                    <div class="method-step-marker"><div class="method-step-num blue">4</div></div>
+                    <div class="method-step-card">
+                        <div class="method-step-label">
+                            <span class="method-step-title-ar">أدوات جمع البيانات</span>
+                            <span class="method-step-title-en">Data Collection Tools</span>
+                        </div>
+                        <div class="method-step-body">
+                            <p>تم جمع البيانات باستخدام <strong>استبيان منظم ذاتي الإجابة (Self-Administered Structured Questionnaire)</strong> مكون من 6 أقسام رئيسية:</p>
+                            <div class="method-detail-box">
+                                <h4><i class="fa-solid fa-clipboard-list"></i> أقسام الاستبيان</h4>
+                                <ul>
+                                    <li><strong>القسم أ:</strong> الموافقة والأهلية (العمر، الجنس، الكلية، الإقامة)</li>
+                                    <li><strong>القسم ب:</strong> الخلفية الاجتماعية والاقتصادية (الدخل، التوظيف، المشاكل الأسرية)</li>
+                                    <li><strong>القسم ج:</strong> استخدام الترامادول (مدى الحياة والاستخدام الحديث)</li>
+                                    <li><strong>القسم د:</strong> الأسباب والسياق والأنماط (دوافع الاستخدام، المواد المصاحبة)</li>
+                                    <li><strong>القسم هـ:</strong> المعرفة والاتجاهات (إدراك المخاطر، سهولة الحصول)</li>
+                                    <li><strong>القسم و:</strong> الصحة النفسية والضغط الأكاديمي</li>
+                                </ul>
+                            </div>
+                            <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:14px">
+                                <span class="method-tag royal"><i class="fa-solid fa-language"></i> ثنائي اللغة (عربي + إنجليزي)</span>
+                                <span class="method-tag blue"><i class="fa-solid fa-list-ol"></i> 26 سؤال</span>
+                                <span class="method-tag gold"><i class="fa-solid fa-layer-group"></i> 6 أقسام</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Step 5: Data Analysis -->
+                <div class="method-step reveal">
+                    <div class="method-step-marker"><div class="method-step-num purple">5</div></div>
+                    <div class="method-step-card">
+                        <div class="method-step-label">
+                            <span class="method-step-title-ar">الأساليب الإحصائية</span>
+                            <span class="method-step-title-en">Statistical Analysis Methods</span>
+                        </div>
+                        <div class="method-step-body">
+                            <p>تم تحليل البيانات باستخدام البرنامج الإحصائي <strong>SPSS (v.26)</strong> مع تطبيق الأساليب التالية:</p>
+                            <div class="method-detail-box">
+                                <h4><i class="fa-solid fa-chart-area"></i> الإحصاء الوصفي</h4>
+                                <ul>
+                                    <li>التكرارات والنسب المئوية (Frequencies & Percentages)</li>
+                                    <li>المتوسطات والانحرافات المعيارية (Means & SD)</li>
+                                    <li>الرسوم البيانية التوضيحية (Charts & Graphs)</li>
+                                </ul>
+                            </div>
+                            <div class="method-detail-box gold-border" style="margin-top:12px">
+                                <h4><i class="fa-solid fa-square-root-variable"></i> الإحصاء الاستدلالي</h4>
+                                <ul>
+                                    <li>اختبار مربع كاي (Chi-Square Test) للعلاقات بين المتغيرات</li>
+                                    <li>نسبة الأرجحية (Odds Ratio) لقياس قوة الارتباط</li>
+                                    <li>فترة الثقة 95% (95% Confidence Interval)</li>
+                                    <li>مستوى الدلالة: p < 0.05</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Step 6: Ethical Considerations -->
+                <div class="method-step reveal">
+                    <div class="method-step-marker"><div class="method-step-num teal">6</div></div>
+                    <div class="method-step-card">
+                        <div class="method-step-label">
+                            <span class="method-step-title-ar">الاعتبارات الأخلاقية</span>
+                            <span class="method-step-title-en">Ethical Considerations</span>
+                        </div>
+                        <div class="method-step-body">
+                            <p>تم الالتزام بجميع المعايير الأخلاقية للبحث العلمي وفقاً لإعلان هلسنكي:</p>
+                            <div class="ethical-badges">
+                                <div class="ethical-badge"><i class="fa-solid fa-shield-check"></i> موافقة مستنيرة</div>
+                                <div class="ethical-badge"><i class="fa-solid fa-user-secret"></i> سرية تامة للبيانات</div>
+                                <div class="ethical-badge"><i class="fa-solid fa-lock"></i> إخفاء الهوية</div>
+                                <div class="ethical-badge"><i class="fa-solid fa-hand-holding-heart"></i> المشاركة الطوعية</div>
+                                <div class="ethical-badge"><i class="fa-solid fa-file-signature"></i> موافقة لجنة الأخلاقيات</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Step 7: Limitations -->
+                <div class="method-step reveal">
+                    <div class="method-step-marker"><div class="method-step-num red">7</div></div>
+                    <div class="method-step-card">
+                        <div class="method-step-label">
+                            <span class="method-step-title-ar">محددات الدراسة</span>
+                            <span class="method-step-title-en">Study Limitations</span>
+                        </div>
+                        <div class="method-step-body">
+                            <div class="method-detail-box" style="border-right-color:var(--danger)">
+                                <ul>
+                                    <li>التصميم المقطعي لا يسمح بتحديد العلاقة السببية بين المتغيرات</li>
+                                    <li>الاعتماد على التقارير الذاتية قد يؤدي لتحيز الإبلاغ (Reporting Bias)</li>
+                                    <li>اقتصار الدراسة على 3 كليات في جامعة واحدة يحد من القدرة على التعميم</li>
+                                    <li>حجم العينة (N=100) قد لا يكون كافياً للتحليلات الفرعية المعقدة</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </main>
+
+    <footer class="main-footer">
+        <div class="footer-brand"><div class="footer-brand-icon"><i class="fa-solid fa-flask-vial"></i></div><span class="footer-brand-text">HNAN Research</span></div>
+        <p class="footer-desc">دراسة إحصائية: انتشار واستخدام الترامادول بين طلاب الجامعات في عدن</p>
+        <div class="footer-divider"></div>
+        <p class="footer-copy">© 2026 جميع الحقوق محفوظة — إعداد: حنان | إشراف: د. حنان</p>
+    </footer>
+    <button id="scroll-top" aria-label="العودة للأعلى"><i class="fa-solid fa-arrow-up"></i></button>
+
+    <script>
+        window.addEventListener('scroll',()=>{const p=(window.scrollY/(document.documentElement.scrollHeight-window.innerHeight))*100;document.getElementById('reading-progress').style.width=p+'%';document.getElementById('main-nav').classList.toggle('scrolled',window.scrollY>50);document.getElementById('scroll-top').classList.toggle('visible',window.scrollY>500)});
+        const mm=document.getElementById('mobile-menu');document.getElementById('mobile-toggle').addEventListener('click',()=>mm.classList.add('open'));document.getElementById('mobile-close').addEventListener('click',()=>mm.classList.remove('open'));mm.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>mm.classList.remove('open')));
+        document.getElementById('scroll-top').addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));
+        const obs=new IntersectionObserver(e=>{e.forEach(x=>{if(x.isIntersecting)x.target.classList.add('active')})},{threshold:.1});document.querySelectorAll('.reveal').forEach(el=>obs.observe(el));
+    </script>
+</body>
+</html>

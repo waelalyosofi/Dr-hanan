@@ -1,0 +1,1013 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الاستبيان — HNAN Research</title>
+    <meta name="description" content="استبيان الدراسة الميدانية: انتشار استخدام الترامادول بين طلاب الجامعات في عدن">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800;900&family=Tajawal:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <style>
+        :root {
+            --royal: #1E3A8A;
+            --royal-deep: #152e6e;
+            --royal-light: #2c4fa8;
+            --royal-glow: #3b63c7;
+            --white: #FFFFFF;
+            --off-white: #F9FAFB;
+            --light-gray: #F1F5F9;
+            --mid-gray: #E2E8F0;
+            --border: #CBD5E1;
+            --text-gray: #64748B;
+            --text-dark: #1E293B;
+            --gold: #D4AF37;
+            --gold-light: #E8CD6D;
+            --gold-dim: #B8941F;
+            --success: #10B981;
+            --danger: #EF4444;
+            --warning: #F59E0B;
+            --info: #3B82F6;
+            --shadow-sm: 0 1px 3px rgba(30,58,138,0.06);
+            --shadow-md: 0 4px 20px rgba(30,58,138,0.08);
+            --shadow-lg: 0 12px 40px rgba(30,58,138,0.12);
+            --radius-sm: 10px;
+            --radius-md: 16px;
+            --radius-lg: 24px;
+            --radius-xl: 32px;
+        }
+
+        *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+        html { scroll-behavior: smooth; scroll-padding-top: 80px; }
+
+        body {
+            font-family: 'Cairo', sans-serif;
+            background: var(--off-white);
+            color: var(--text-dark);
+            overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
+            line-height: 1.7;
+        }
+        h1, h2, h3, h4, h5, h6 { font-family: 'Tajawal', sans-serif; line-height: 1.3; }
+
+        /* ═══ Progress Bar ═══ */
+        #reading-progress {
+            position: fixed; top: 0; right: 0;
+            width: 0%; height: 3px;
+            background: linear-gradient(90deg, var(--royal), var(--gold), var(--royal-glow));
+            z-index: 9999; transition: width 0.1s linear;
+        }
+
+        /* ═══ Navigation ═══ */
+        .main-nav {
+            position: sticky; top: 0; z-index: 100;
+            background: rgba(255,255,255,0.88); backdrop-filter: blur(24px) saturate(180%);
+            border-bottom: 1px solid rgba(30,58,138,0.06);
+            transition: all 0.3s ease;
+        }
+        .main-nav.scrolled {
+            box-shadow: 0 4px 30px rgba(30,58,138,0.08);
+            background: rgba(255,255,255,0.95);
+        }
+        .nav-inner {
+            max-width: 1280px; margin: 0 auto; padding: 0 32px;
+            display: flex; justify-content: space-between; align-items: center; height: 72px;
+        }
+        .nav-brand { display: flex; align-items: center; gap: 12px; text-decoration: none; }
+        .nav-brand-icon {
+            width: 40px; height: 40px; background: var(--royal);
+            border-radius: var(--radius-sm); display: flex; align-items: center; justify-content: center;
+            color: var(--gold); font-size: 1rem;
+            box-shadow: 0 2px 10px rgba(30,58,138,0.2);
+        }
+        .nav-brand-text { font-family: 'Tajawal'; font-weight: 900; font-size: 1.1rem; color: var(--royal); letter-spacing: 1px; }
+        .nav-brand-sub { display: block; font-size: 0.6rem; font-weight: 500; color: var(--text-gray); letter-spacing: 2px; }
+
+        .nav-links { display: flex; gap: 8px; list-style: none; align-items: center; }
+        .nav-links a {
+            color: var(--text-gray); text-decoration: none; font-weight: 600;
+            font-size: 0.85rem; padding: 8px 16px; border-radius: 8px;
+            transition: all 0.3s ease;
+        }
+        .nav-links a:hover, .nav-links a.active { color: var(--royal); background: rgba(30,58,138,0.06); }
+
+        .nav-back {
+            display: inline-flex; align-items: center; gap: 8px;
+            padding: 10px 20px; background: var(--royal); color: var(--white);
+            font-weight: 700; font-size: 0.82rem; border: none; border-radius: 10px;
+            cursor: pointer; text-decoration: none; transition: all 0.3s ease;
+            box-shadow: 0 2px 12px rgba(30,58,138,0.2);
+        }
+        .nav-back:hover { background: var(--royal-light); transform: translateY(-1px); }
+
+        .mobile-toggle {
+            display: none; background: none; border: none;
+            color: var(--royal); font-size: 1.3rem; cursor: pointer;
+            width: 44px; height: 44px; border-radius: 10px;
+        }
+        .mobile-menu {
+            position: fixed; inset: 0; z-index: 200; background: var(--royal);
+            display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 20px;
+            transform: translateX(100%); transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .mobile-menu.open { transform: translateX(0); }
+        .mobile-menu a { color: var(--white); text-decoration: none; font-size: 1.2rem; font-weight: 700; padding: 12px 24px; border-radius: 10px; transition: all 0.3s; }
+        .mobile-menu a:hover { background: rgba(255,255,255,0.1); color: var(--gold); }
+        .mobile-close {
+            position: absolute; top: 20px; left: 20px;
+            background: rgba(255,255,255,0.1); border: none;
+            color: var(--white); font-size: 1.4rem; cursor: pointer;
+            width: 48px; height: 48px; border-radius: 12px;
+            display: flex; align-items: center; justify-content: center;
+        }
+        @media (max-width: 968px) {
+            .nav-links, .nav-back { display: none; }
+            .mobile-toggle { display: flex; align-items: center; justify-content: center; }
+        }
+
+        /* ═══ PAGE HERO ═══ */
+        .page-hero {
+            background: linear-gradient(135deg, var(--royal) 0%, var(--royal-deep) 100%);
+            padding: 80px 32px 100px; text-align: center; position: relative; overflow: hidden;
+        }
+        .page-hero::before {
+            content: ''; position: absolute; inset: 0;
+            background:
+                radial-gradient(ellipse at 30% 50%, rgba(59,99,199,0.3) 0%, transparent 60%),
+                radial-gradient(ellipse at 70% 30%, rgba(212,175,55,0.08) 0%, transparent 50%);
+        }
+        .page-hero::after {
+            content: ''; position: absolute; inset: 0; opacity: 0.03;
+            background-image:
+                linear-gradient(rgba(255,255,255,0.5) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(255,255,255,0.5) 1px, transparent 1px);
+            background-size: 60px 60px;
+        }
+        .page-hero-inner { position: relative; z-index: 2; max-width: 800px; margin: 0 auto; }
+        .page-hero-badge {
+            display: inline-flex; align-items: center; gap: 10px;
+            padding: 10px 24px; border-radius: 50px;
+            background: rgba(255,255,255,0.08);
+            border: 1px solid rgba(255,255,255,0.12);
+            margin-bottom: 24px;
+            animation: fadeUp 0.7s ease 0.2s both;
+        }
+        .page-hero-badge i { color: var(--gold); }
+        .page-hero-badge span { color: rgba(255,255,255,0.8); font-size: 0.78rem; font-weight: 600; letter-spacing: 3px; text-transform: uppercase; }
+        .page-hero h1 {
+            color: var(--white); font-size: clamp(1.8rem, 4vw, 3rem);
+            font-weight: 900; margin-bottom: 12px;
+            animation: fadeUp 0.7s ease 0.4s both;
+        }
+        .page-hero h1 .gold { color: var(--gold); }
+        .page-hero-en {
+            color: rgba(255,255,255,0.45); font-size: 0.9rem;
+            direction: ltr; font-style: italic; margin-bottom: 16px;
+            animation: fadeUp 0.7s ease 0.55s both;
+        }
+        .page-hero p {
+            color: rgba(255,255,255,0.55); font-size: 0.95rem;
+            max-width: 600px; margin: 0 auto;
+            animation: fadeUp 0.7s ease 0.7s both;
+        }
+        @keyframes fadeUp { from { opacity: 0; transform: translateY(25px); } to { opacity: 1; transform: translateY(0); } }
+
+        /* ═══ LANGUAGE TOGGLE ═══ */
+        .lang-toggle-wrap {
+            display: flex; justify-content: center; margin: -30px auto 40px;
+            position: relative; z-index: 10;
+        }
+        .lang-toggle {
+            display: inline-flex; background: var(--white);
+            border-radius: 14px; padding: 5px;
+            box-shadow: var(--shadow-lg);
+            border: 1px solid rgba(30,58,138,0.06);
+        }
+        .lang-btn {
+            padding: 10px 28px; border: none; border-radius: 10px;
+            font-family: 'Cairo', sans-serif; font-weight: 700; font-size: 0.85rem;
+            cursor: pointer; transition: all 0.3s ease;
+            background: transparent; color: var(--text-gray);
+            display: flex; align-items: center; gap: 8px;
+        }
+        .lang-btn.active {
+            background: var(--royal); color: var(--white);
+            box-shadow: 0 2px 12px rgba(30,58,138,0.25);
+        }
+        .lang-btn:not(.active):hover { background: var(--light-gray); }
+
+        /* ═══ QUESTIONNAIRE CONTENT ═══ */
+        .q-container {
+            max-width: 1280px; margin: 0 auto; padding: 0 32px 100px;
+            display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px;
+        }
+
+        /* Section Card */
+        .q-section {
+            background: var(--white); border-radius: var(--radius-lg);
+            border: 1px solid rgba(30,58,138,0.06);
+            margin-bottom: 28px; overflow: hidden;
+            box-shadow: var(--shadow-sm);
+            transition: all 0.4s ease;
+        }
+        .q-section:hover { box-shadow: var(--shadow-md); transform: translateY(-2px); }
+        .q-section.full-width { grid-column: span 2; }
+
+        .q-section-header {
+            display: flex; align-items: center; gap: 16px;
+            padding: 24px 28px;
+            background: linear-gradient(135deg, var(--royal) 0%, var(--royal-light) 100%);
+            cursor: pointer; transition: all 0.3s;
+        }
+        .q-section-header:hover { filter: brightness(1.05); }
+
+        .q-section-icon {
+            width: 48px; height: 48px; min-width: 48px;
+            background: rgba(255,255,255,0.12); border-radius: 12px;
+            display: flex; align-items: center; justify-content: center;
+            color: var(--gold); font-size: 1.1rem;
+            backdrop-filter: blur(10px);
+        }
+        .q-section-titles { flex: 1; }
+        .q-section-title-ar {
+            color: var(--white); font-family: 'Tajawal';
+            font-size: 1.15rem; font-weight: 800;
+        }
+        .q-section-title-en {
+            color: rgba(255,255,255,0.5); font-size: 0.72rem;
+            font-weight: 500; direction: ltr; display: inline-block;
+        }
+        .q-section-badge {
+            padding: 6px 14px; border-radius: 8px;
+            background: rgba(255,255,255,0.1); color: rgba(255,255,255,0.7);
+            font-size: 0.7rem; font-weight: 700; letter-spacing: 1px;
+        }
+        .q-section-toggle {
+            color: rgba(255,255,255,0.5); font-size: 0.8rem;
+            transition: transform 0.3s;
+        }
+        .q-section.open .q-section-toggle { transform: rotate(180deg); }
+
+        .q-section-body {
+            max-height: 0; overflow: hidden;
+            transition: max-height 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .q-section.open .q-section-body { max-height: 2000px; }
+        .q-section-content { padding: 28px; }
+
+        /* Question Item */
+        .q-item {
+            padding: 20px 0; border-bottom: 1px solid var(--light-gray);
+        }
+        .q-item:last-child { border-bottom: none; padding-bottom: 0; }
+        .q-item:first-child { padding-top: 0; }
+
+        .q-number {
+            display: inline-flex; align-items: center; justify-content: center;
+            width: 28px; height: 28px; min-width: 28px;
+            background: var(--royal); color: var(--white);
+            border-radius: 8px; font-size: 0.75rem; font-weight: 900;
+            margin-left: 10px;
+        }
+
+        .q-text-ar {
+            font-size: 0.95rem; font-weight: 700; color: var(--text-dark);
+            margin-bottom: 4px; display: flex; align-items: flex-start; gap: 10px;
+        }
+        .q-text-en {
+            font-size: 0.78rem; color: var(--text-gray); direction: ltr;
+            display: block; text-align: left; margin-bottom: 14px;
+            padding-right: 38px; font-style: italic;
+        }
+
+        /* Options */
+        .q-options { display: flex; flex-wrap: wrap; gap: 10px; padding-right: 38px; }
+        .q-option {
+            display: inline-flex; align-items: center; gap: 8px;
+            padding: 8px 16px; border-radius: 10px;
+            background: var(--light-gray); border: 1.5px solid transparent;
+            font-size: 0.82rem; font-weight: 600; color: var(--text-dark);
+            transition: all 0.3s ease; cursor: default;
+        }
+        .q-option:hover {
+            border-color: var(--royal); background: rgba(30,58,138,0.04);
+        }
+        .q-option .radio {
+            width: 16px; height: 16px; border-radius: 50%;
+            border: 2px solid var(--border); background: var(--white);
+            display: flex; align-items: center; justify-content: center;
+            transition: all 0.3s;
+        }
+        .q-option:hover .radio { border-color: var(--royal); }
+        .q-option .check {
+            width: 16px; height: 16px; border-radius: 4px;
+            border: 2px solid var(--border); background: var(--white);
+            display: flex; align-items: center; justify-content: center;
+            transition: all 0.3s;
+        }
+        .q-option:hover .check { border-color: var(--royal); }
+
+        .q-option-ar { font-size: 0.82rem; }
+        .q-option-en { font-size: 0.7rem; color: var(--text-gray); margin-right: 4px; }
+
+        .q-input-line {
+            display: inline-flex; align-items: center; gap: 8px;
+            margin-right: 38px;
+        }
+        .q-input-placeholder {
+            width: 200px; height: 36px; border-radius: 8px;
+            border: 1.5px dashed var(--border); background: var(--light-gray);
+            display: flex; align-items: center; justify-content: center;
+            color: var(--text-gray); font-size: 0.75rem;
+        }
+
+        /* Multi-select note */
+        .q-multi-note {
+            display: inline-flex; align-items: center; gap: 6px;
+            padding: 4px 12px; border-radius: 6px;
+            background: rgba(245,158,11,0.08); color: var(--warning);
+            font-size: 0.7rem; font-weight: 700; margin-bottom: 10px;
+            margin-right: 38px;
+        }
+
+        /* ═══ SAMPLE DISTRIBUTION TABLE ═══ */
+        .sample-section {
+            background: var(--white); border-radius: var(--radius-lg);
+            border: 1px solid rgba(30,58,138,0.06);
+            margin-bottom: 28px; overflow: hidden;
+            box-shadow: var(--shadow-sm);
+            grid-column: span 2;
+        }
+        .sample-header {
+            background: linear-gradient(135deg, var(--gold-dim) 0%, var(--gold) 100%);
+            padding: 24px 28px; display: flex; align-items: center; gap: 16px;
+        }
+        .sample-header-icon {
+            width: 48px; height: 48px; min-width: 48px;
+            background: rgba(255,255,255,0.2); border-radius: 12px;
+            display: flex; align-items: center; justify-content: center;
+            color: var(--royal); font-size: 1.1rem;
+        }
+        .sample-header h3 { color: var(--royal-deep); font-family: 'Tajawal'; font-size: 1.15rem; font-weight: 800; }
+        .sample-header span { color: var(--royal); font-size: 0.72rem; display: block; direction: ltr; }
+
+        .sample-table-wrap { padding: 28px; }
+        .sample-table {
+            width: 100%; border-collapse: collapse; border-spacing: 0;
+            border-radius: 12px; overflow: hidden;
+        }
+        .sample-table thead th {
+            background: var(--royal); color: var(--white);
+            padding: 14px 20px; font-weight: 700; font-size: 0.85rem;
+            text-align: center;
+        }
+        .sample-table tbody td {
+            padding: 14px 20px; text-align: center;
+            font-size: 0.88rem; font-weight: 600;
+            border-bottom: 1px solid var(--light-gray);
+        }
+        .sample-table tbody tr:last-child td { border-bottom: none; }
+        .sample-table tbody tr:hover { background: rgba(30,58,138,0.02); }
+        .sample-table .total-row { background: var(--light-gray); font-weight: 900; }
+        .sample-table .total-row td { color: var(--royal); }
+        .sample-table .eq-cell {
+            font-family: 'Courier New', monospace; font-size: 0.75rem;
+            color: var(--text-gray); direction: ltr;
+        }
+
+        /* ═══ FOOTER ═══ */
+        .main-footer {
+            background: var(--royal-deep); color: var(--white);
+            padding: 50px 32px 24px; text-align: center;
+        }
+        .footer-brand { display: inline-flex; align-items: center; gap: 10px; margin-bottom: 12px; }
+        .footer-brand-icon {
+            width: 36px; height: 36px; background: rgba(255,255,255,0.1);
+            border-radius: 10px; display: flex; align-items: center; justify-content: center;
+            color: var(--gold); font-size: 0.9rem;
+        }
+        .footer-brand-text { font-family: 'Tajawal'; font-weight: 900; font-size: 1.2rem; color: var(--white); letter-spacing: 2px; }
+        .footer-desc { color: rgba(255,255,255,0.4); font-size: 0.85rem; max-width: 500px; margin: 0 auto 24px; }
+        .footer-divider { width: 100%; max-width: 300px; height: 1px; background: rgba(255,255,255,0.08); margin: 0 auto 16px; }
+        .footer-copy { color: rgba(255,255,255,0.25); font-size: 0.72rem; letter-spacing: 1px; }
+
+        /* ═══ Scroll Top ═══ */
+        #scroll-top {
+            position: fixed; bottom: 28px; left: 28px;
+            width: 48px; height: 48px; background: var(--royal);
+            color: var(--white); border: none; border-radius: 14px;
+            font-size: 1rem; cursor: pointer; z-index: 90;
+            display: flex; align-items: center; justify-content: center;
+            opacity: 0; transform: translateY(20px); transition: all 0.3s ease;
+            box-shadow: 0 4px 20px rgba(30,58,138,0.3);
+        }
+        #scroll-top.visible { opacity: 1; transform: translateY(0); }
+        #scroll-top:hover { background: var(--royal-light); transform: translateY(-3px); }
+
+        .reveal { opacity: 0; transform: translateY(30px); transition: all 0.7s cubic-bezier(0.4, 0, 0.2, 1); }
+        .reveal.active { opacity: 1; transform: translateY(0); }
+
+        /* ═══ LANGUAGE VISIBILITY ═══ */
+        body.lang-ar .en-only { display: none !important; }
+        body.lang-en .ar-only { display: none !important; }
+        body.lang-both .en-only, body.lang-both .ar-only { display: initial; }
+
+        @media (max-width: 768px) {
+            .q-container { padding: 0 16px 80px; grid-template-columns: 1fr; }
+            .q-section.full-width { grid-column: span 1; }
+            .q-section-header { padding: 18px 20px; }
+            .q-section-content { padding: 20px; }
+            .q-options { gap: 8px; padding-right: 0; }
+            .q-text-en { padding-right: 0; }
+            .q-input-line { margin-right: 0; }
+            .q-multi-note { margin-right: 0; }
+            .hero-meta { flex-direction: column; gap: 16px; }
+            .page-hero { padding: 60px 20px 80px; }
+            .sample-table { font-size: 0.78rem; }
+        }
+    </style>
+</head>
+<body class="lang-both">
+    <div id="reading-progress"></div>
+
+    <!-- Navigation -->
+    <header class="main-nav" id="main-nav">
+        <nav class="nav-inner">
+            <a href="index.html" class="nav-brand">
+                <div class="nav-brand-icon"><i class="fa-solid fa-flask-vial"></i></div>
+                <div>
+                    <span class="nav-brand-text">HNAN</span>
+                    <span class="nav-brand-sub">Research Dashboard</span>
+                </div>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html">الرئيسية</a></li>
+                <li><a href="questionnaire.html" class="active">الاستبيان</a></li>
+                <li><a href="methodology.html">المنهجية</a></li>
+                <li><a href="statistics.html">التحليل الإحصائي</a></li>
+                <li><a href="references.html">المراجع</a></li>
+                <li><a href="researcher.html">الباحثة</a></li>
+            </ul>
+            <a href="index.html" class="nav-back">
+                <i class="fa-solid fa-chart-column"></i>
+                لوحة البيانات
+            </a>
+            <button class="mobile-toggle" id="mobile-toggle" aria-label="القائمة">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </nav>
+    </header>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobile-menu">
+        <button class="mobile-close" id="mobile-close"><i class="fa-solid fa-xmark"></i></button>
+        <a href="index.html">الرئيسية</a>
+        <a href="questionnaire.html">الاستبيان</a>
+        <a href="methodology.html">المنهجية</a>
+        <a href="statistics.html">التحليل الإحصائي</a>
+        <a href="references.html">المراجع</a>
+        <a href="researcher.html">الباحثة</a>
+    </div>
+
+    <main>
+        <!-- Page Hero -->
+        <section class="page-hero">
+            <div class="page-hero-inner">
+                <div class="page-hero-badge">
+                    <i class="fa-solid fa-clipboard-list"></i>
+                    <span>Annex 1 — الملحق الأول</span>
+                </div>
+                <h1>استبيان <span class="gold">الدراسة الميدانية</span></h1>
+                <p class="page-hero-en">Research Questionnaire — Tramadol Use Study</p>
+                <p>أداة جمع البيانات الأولية المستخدمة في الدراسة الميدانية لقياس مدى انتشار وعوامل استخدام الترامادول بين طلاب الجامعات</p>
+            </div>
+        </section>
+
+        <!-- Language Toggle -->
+        <div class="lang-toggle-wrap">
+            <div class="lang-toggle">
+                <button class="lang-btn active" data-lang="both" onclick="switchLang('both', this)">
+                    <i class="fa-solid fa-language"></i> عربي + English
+                </button>
+                <button class="lang-btn" data-lang="ar" onclick="switchLang('ar', this)">
+                    <i class="fa-solid fa-font"></i> عربي فقط
+                </button>
+                <button class="lang-btn" data-lang="en" onclick="switchLang('en', this)">
+                    <i class="fa-solid fa-font"></i> English Only
+                </button>
+            </div>
+        </div>
+
+        <div class="q-container">
+
+            <!-- ═══════════ SECTION A ═══════════ -->
+            <div class="q-section open reveal">
+                <div class="q-section-header" onclick="toggleSection(this)">
+                    <div class="q-section-icon"><i class="fa-solid fa-user-check"></i></div>
+                    <div class="q-section-titles">
+                        <div class="q-section-title-ar">القسم أ: الموافقة والأهلية</div>
+                        <div class="q-section-title-en">Section A: Consent and Eligibility</div>
+                    </div>
+                    <div class="q-section-badge">5 أسئلة</div>
+                    <i class="fa-solid fa-chevron-down q-section-toggle"></i>
+                </div>
+                <div class="q-section-body">
+                    <div class="q-section-content">
+
+                        <!-- Q1: Age -->
+                        <div class="q-item">
+                            <div class="q-text-ar"><span class="q-number">1</span> <span class="ar-only">العمر:</span></div>
+                            <span class="q-text-en en-only">Age: _____ years</span>
+                            <div class="q-input-line">
+                                <div class="q-input-placeholder"><span class="ar-only">_______ سنة</span><span class="en-only">_____ years</span></div>
+                            </div>
+                        </div>
+
+                        <!-- Q2: Gender -->
+                        <div class="q-item">
+                            <div class="q-text-ar"><span class="q-number">2</span> <span class="ar-only">الجنس:</span></div>
+                            <span class="q-text-en en-only">Gender:</span>
+                            <div class="q-options">
+                                <div class="q-option"><span class="radio"></span> <span class="q-option-ar ar-only">ذكر</span> <span class="q-option-en en-only">Male</span></div>
+                                <div class="q-option"><span class="radio"></span> <span class="q-option-ar ar-only">أنثى</span> <span class="q-option-en en-only">Female</span></div>
+                            </div>
+                        </div>
+
+                        <!-- Q3: Faculty -->
+                        <div class="q-item">
+                            <div class="q-text-ar"><span class="q-number">3</span> <span class="ar-only">الكلية / التخصص:</span></div>
+                            <span class="q-text-en en-only">Faculty/Discipline:</span>
+                            <div class="q-input-line">
+                                <div class="q-input-placeholder">____________________</div>
+                            </div>
+                        </div>
+
+                        <!-- Q4: Marital Status -->
+                        <div class="q-item">
+                            <div class="q-text-ar"><span class="q-number">4</span> <span class="ar-only">الحالة الاجتماعية:</span></div>
+                            <span class="q-text-en en-only">Marital Status:</span>
+                            <div class="q-options">
+                                <div class="q-option"><span class="radio"></span> <span class="q-option-ar ar-only">أعزب/عزباء</span> <span class="q-option-en en-only">Single</span></div>
+                                <div class="q-option"><span class="radio"></span> <span class="q-option-ar ar-only">متزوج/ة</span> <span class="q-option-en en-only">Married</span></div>
+                            </div>
+                        </div>
+
+                        <!-- Q5: Residence -->
+                        <div class="q-item">
+                            <div class="q-text-ar"><span class="q-number">5</span> <span class="ar-only">مكان الإقامة الحالي:</span></div>
+                            <span class="q-text-en en-only">Current Residence:</span>
+                            <div class="q-options">
+                                <div class="q-option"><span class="radio"></span> <span class="q-option-ar ar-only">داخل الحرم الجامعي</span> <span class="q-option-en en-only">On campus</span></div>
+                                <div class="q-option"><span class="radio"></span> <span class="q-option-ar ar-only">خارج الحرم مع العائلة</span> <span class="q-option-en en-only">Off campus with family</span></div>
+                                <div class="q-option"><span class="radio"></span> <span class="q-option-ar ar-only">خارج الحرم بمفردي/مع أصدقاء</span> <span class="q-option-en en-only">Off campus alone/with friends</span></div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+            <!-- ═══════════ SECTION B ═══════════ -->
+            <div class="q-section reveal">
+                <div class="q-section-header" onclick="toggleSection(this)">
+                    <div class="q-section-icon"><i class="fa-solid fa-chart-line"></i></div>
+                    <div class="q-section-titles">
+                        <div class="q-section-title-ar">القسم ب: الخلفية الاجتماعية والاقتصادية</div>
+                        <div class="q-section-title-en">Section B: Socio-economic and Background</div>
+                    </div>
+                    <div class="q-section-badge">4 أسئلة</div>
+                    <i class="fa-solid fa-chevron-down q-section-toggle"></i>
+                </div>
+                <div class="q-section-body">
+                    <div class="q-section-content">
+
+                        <div class="q-item">
+                            <div class="q-text-ar"><span class="q-number">6</span> <span class="ar-only">الدخل الشهري للأسرة:</span></div>
+                            <span class="q-text-en en-only">Monthly household income:</span>
+                            <div class="q-options">
+                                <div class="q-option"><span class="radio"></span> <span class="q-option-ar ar-only">منخفض</span> <span class="q-option-en en-only">Low</span></div>
+                                <div class="q-option"><span class="radio"></span> <span class="q-option-ar ar-only">متوسط</span> <span class="q-option-en en-only">Middle</span></div>
+                                <div class="q-option"><span class="radio"></span> <span class="q-option-ar ar-only">مرتفع</span> <span class="q-option-en en-only">High</span></div>
+                            </div>
+                        </div>
+
+                        <div class="q-item">
+                            <div class="q-text-ar"><span class="q-number">7</span> <span class="ar-only">هل تعاني من مشاكل أسرية؟</span></div>
+                            <span class="q-text-en en-only">Do you suffer from family problems?</span>
+                            <div class="q-options">
+                                <div class="q-option"><span class="radio"></span> <span class="q-option-ar ar-only">نعم</span> <span class="q-option-en en-only">Yes</span></div>
+                                <div class="q-option"><span class="radio"></span> <span class="q-option-ar ar-only">لا</span> <span class="q-option-en en-only">No</span></div>
+                            </div>
+                        </div>
+
+                        <div class="q-item">
+                            <div class="q-text-ar"><span class="q-number">8</span> <span class="ar-only">حالة التوظيف (إلى جانب الدراسة):</span></div>
+                            <span class="q-text-en en-only">Employment status (besides studies):</span>
+                            <div class="q-options">
+                                <div class="q-option"><span class="radio"></span> <span class="q-option-ar ar-only">موظف جزئي</span> <span class="q-option-en en-only">Part-time</span></div>
+                                <div class="q-option"><span class="radio"></span> <span class="q-option-ar ar-only">موظف كامل</span> <span class="q-option-en en-only">Full-time</span></div>
+                                <div class="q-option"><span class="radio"></span> <span class="q-option-ar ar-only">غير موظف</span> <span class="q-option-en en-only">Unemployed</span></div>
+                            </div>
+                        </div>
+
+                        <div class="q-item">
+                            <div class="q-text-ar"><span class="q-number">9</span> <span class="ar-only">هل سبق تشخيصك بحالة ألم مزمن؟</span></div>
+                            <span class="q-text-en en-only">Have you ever been diagnosed with a chronic pain condition?</span>
+                            <div class="q-options">
+                                <div class="q-option"><span class="radio"></span> <span class="q-option-ar ar-only">نعم</span> <span class="q-option-en en-only">Yes</span></div>
+                                <div class="q-option"><span class="radio"></span> <span class="q-option-ar ar-only">لا</span> <span class="q-option-en en-only">No</span></div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+            <!-- ═══════════ SECTION C ═══════════ -->
+            <div class="q-section reveal">
+                <div class="q-section-header" onclick="toggleSection(this)">
+                    <div class="q-section-icon"><i class="fa-solid fa-pills"></i></div>
+                    <div class="q-section-titles">
+                        <div class="q-section-title-ar">القسم ج: استخدام الترامادول (مدى الحياة والحديث)</div>
+                        <div class="q-section-title-en">Section C: Tramadol Use (Lifetime and Recent)</div>
+                    </div>
+                    <div class="q-section-badge">6 أسئلة</div>
+                    <i class="fa-solid fa-chevron-down q-section-toggle"></i>
+                </div>
+                <div class="q-section-body">
+                    <div class="q-section-content">
+
+                        <div class="q-item">
+                            <div class="q-text-ar"><span class="q-number">10</span> <span class="ar-only">هل سمعت عن الترامادول؟</span></div>
+                            <span class="q-text-en en-only">Have you heard of tramadol?</span>
+                            <div class="q-options">
+                                <div class="q-option"><span class="radio"></span> <span class="q-option-ar ar-only">نعم</span> <span class="q-option-en en-only">Yes</span></div>
+                                <div class="q-option"><span class="radio"></span> <span class="q-option-ar ar-only">لا</span> <span class="q-option-en en-only">No</span></div>
+                            </div>
+                        </div>
+
+                        <div class="q-item">
+                            <div class="q-text-ar"><span class="q-number">11</span> <span class="ar-only">هل سبق لك استخدام الترامادول (حتى مرة واحدة)؟</span></div>
+                            <span class="q-text-en en-only">Have you ever used tramadol (even once)?</span>
+                            <div class="q-options">
+                                <div class="q-option"><span class="radio"></span> <span class="q-option-ar ar-only">نعم</span> <span class="q-option-en en-only">Yes</span></div>
+                                <div class="q-option"><span class="radio"></span> <span class="q-option-ar ar-only">لا</span> <span class="q-option-en en-only">No</span></div>
+                            </div>
+                        </div>
+
+                        <div class="q-item">
+                            <div class="q-text-ar"><span class="q-number">12</span> <span class="ar-only">أين سمعت عن الترامادول؟</span></div>
+                            <span class="q-text-en en-only">Where did you hear about tramadol? (select all that apply)</span>
+                            <div class="q-multi-note"><i class="fa-solid fa-circle-info"></i> <span class="ar-only">اختر كل ما ينطبق</span><span class="en-only">Select all that apply</span></div>
+                            <div class="q-options">
+                                <div class="q-option"><span class="check"></span> <span class="q-option-ar ar-only">وصفة طبيب</span> <span class="q-option-en en-only">Prescribed by a doctor</span></div>
+                                <div class="q-option"><span class="check"></span> <span class="q-option-ar ar-only">العائلة / الأصدقاء</span> <span class="q-option-en en-only">Family/Friends</span></div>
+                                <div class="q-option"><span class="check"></span> <span class="q-option-ar ar-only">الصيدلية بدون وصفة</span> <span class="q-option-en en-only">Pharmacy without prescription</span></div>
+                                <div class="q-option"><span class="check"></span> <span class="q-option-ar ar-only">بائع متجول</span> <span class="q-option-en en-only">Street vendor</span></div>
+                            </div>
+                        </div>
+
+                        <div class="q-item">
+                            <div class="q-text-ar"><span class="q-number">13</span> <span class="ar-only">كيف حصلت على الترامادول لأول مرة؟</span></div>
+                            <span class="q-text-en en-only">How did you obtain tramadol for the first time?</span>
+                            <div class="q-options">
+                                <div class="q-option"><span class="radio"></span> <span class="q-option-ar ar-only">بسهولة</span> <span class="q-option-en en-only">Easily</span></div>
+                                <div class="q-option"><span class="radio"></span> <span class="q-option-ar ar-only">بصعوبة</span> <span class="q-option-en en-only">Difficult</span></div>
+                                <div class="q-option"><span class="radio"></span> <span class="q-option-ar ar-only">بصعوبة كبيرة</span> <span class="q-option-en en-only">Great Difficulty</span></div>
+                            </div>
+                        </div>
+
+                        <div class="q-item">
+                            <div class="q-text-ar"><span class="q-number">14</span> <span class="ar-only">متى آخر مرة استخدمت فيها الترامادول؟</span></div>
+                            <span class="q-text-en en-only">When did you last use tramadol?</span>
+                            <div class="q-options">
+                                <div class="q-option"><span class="radio"></span> <span class="q-option-ar ar-only">أقل من شهر</span> <span class="q-option-en en-only">Less than one month</span></div>
+                                <div class="q-option"><span class="radio"></span> <span class="q-option-ar ar-only">أكثر من شهر</span> <span class="q-option-en en-only">More than one month ago</span></div>
+                            </div>
+                        </div>
+
+                        <div class="q-item">
+                            <div class="q-text-ar"><span class="q-number">15</span> <span class="ar-only">كم مرة تستخدم الترامادول حالياً؟</span></div>
+                            <span class="q-text-en en-only">How often do you currently use tramadol?</span>
+                            <div class="q-options">
+                                <div class="q-option"><span class="radio"></span> <span class="q-option-ar ar-only">يومياً</span> <span class="q-option-en en-only">Daily</span></div>
+                                <div class="q-option"><span class="radio"></span> <span class="q-option-ar ar-only">أسبوعياً</span> <span class="q-option-en en-only">Weekly</span></div>
+                                <div class="q-option"><span class="radio"></span> <span class="q-option-ar ar-only">شهرياً</span> <span class="q-option-en en-only">Monthly</span></div>
+                                <div class="q-option"><span class="radio"></span> <span class="q-option-ar ar-only">أقل من شهرياً</span> <span class="q-option-en en-only">Less than monthly</span></div>
+                                <div class="q-option"><span class="radio"></span> <span class="q-option-ar ar-only">لا أستخدمه حالياً</span> <span class="q-option-en en-only">Not currently using</span></div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+            <!-- ═══════════ SECTION D ═══════════ -->
+            <div class="q-section reveal">
+                <div class="q-section-header" onclick="toggleSection(this)">
+                    <div class="q-section-icon"><i class="fa-solid fa-clipboard-question"></i></div>
+                    <div class="q-section-titles">
+                        <div class="q-section-title-ar">القسم د: الأسباب والسياق والأنماط</div>
+                        <div class="q-section-title-en">Section D: Reasons, Context, and Patterns</div>
+                    </div>
+                    <div class="q-section-badge">3 أسئلة</div>
+                    <i class="fa-solid fa-chevron-down q-section-toggle"></i>
+                </div>
+                <div class="q-section-body">
+                    <div class="q-section-content">
+
+                        <div class="q-item">
+                            <div class="q-text-ar"><span class="q-number">16</span> <span class="ar-only">الأسباب الرئيسية لاستخدام الترامادول:</span></div>
+                            <span class="q-text-en en-only">Main reason(s) for using tramadol (tick all that apply):</span>
+                            <div class="q-multi-note"><i class="fa-solid fa-circle-info"></i> <span class="ar-only">اختر كل ما ينطبق</span><span class="en-only">Select all that apply</span></div>
+                            <div class="q-options">
+                                <div class="q-option"><span class="check"></span> <span class="q-option-ar ar-only">تسكين الألم (طبي)</span> <span class="q-option-en en-only">Pain relief (medical)</span></div>
+                                <div class="q-option"><span class="check"></span> <span class="q-option-ar ar-only">للدراسة/تعزيز التركيز</span> <span class="q-option-en en-only">To study/boost concentration</span></div>
+                                <div class="q-option"><span class="check"></span> <span class="q-option-ar ar-only">للبقاء مستيقظاً</span> <span class="q-option-en en-only">To stay awake</span></div>
+                                <div class="q-option"><span class="check"></span> <span class="q-option-ar ar-only">ترفيهي/للمتعة</span> <span class="q-option-en en-only">Recreational/for fun</span></div>
+                                <div class="q-option"><span class="check"></span> <span class="q-option-ar ar-only">للتعامل مع التوتر/القلق</span> <span class="q-option-en en-only">To cope with stress/anxiety</span></div>
+                                <div class="q-option"><span class="check"></span> <span class="q-option-ar ar-only">ضغط الأقران</span> <span class="q-option-en en-only">Peer pressure/social use</span></div>
+                                <div class="q-option"><span class="check"></span> <span class="q-option-ar ar-only">لتقليل أعراض انسحاب مواد أخرى</span> <span class="q-option-en en-only">To reduce withdrawal</span></div>
+                            </div>
+                        </div>
+
+                        <div class="q-item">
+                            <div class="q-text-ar"><span class="q-number">17</span> <span class="ar-only">هل تستخدم الترامادول مع مواد أخرى؟</span></div>
+                            <span class="q-text-en en-only">Do you use tramadol together with other substances? (tick all)</span>
+                            <div class="q-multi-note"><i class="fa-solid fa-circle-info"></i> <span class="ar-only">اختر كل ما ينطبق</span><span class="en-only">Select all that apply</span></div>
+                            <div class="q-options">
+                                <div class="q-option"><span class="check"></span> <span class="q-option-ar ar-only">القات</span> <span class="q-option-en en-only">Khat</span></div>
+                                <div class="q-option"><span class="check"></span> <span class="q-option-ar ar-only">القنب</span> <span class="q-option-en en-only">Cannabis</span></div>
+                                <div class="q-option"><span class="check"></span> <span class="q-option-ar ar-only">البنزوديازيبينات</span> <span class="q-option-en en-only">Benzodiazepines</span></div>
+                                <div class="q-option"><span class="check"></span> <span class="q-option-ar ar-only">أدوية أخرى موصوفة</span> <span class="q-option-en en-only">Other prescribed meds</span></div>
+                                <div class="q-option"><span class="check"></span> <span class="q-option-ar ar-only">لا شيء</span> <span class="q-option-en en-only">None</span></div>
+                            </div>
+                        </div>
+
+                        <div class="q-item">
+                            <div class="q-text-ar"><span class="q-number">18</span> <span class="ar-only">هل عانيت من أي مما يلي بعد استخدام الترامادول؟</span></div>
+                            <span class="q-text-en en-only">Have you experienced any of the following after using tramadol? (tick all)</span>
+                            <div class="q-multi-note"><i class="fa-solid fa-circle-info"></i> <span class="ar-only">اختر كل ما ينطبق</span><span class="en-only">Select all that apply</span></div>
+                            <div class="q-options">
+                                <div class="q-option"><span class="check"></span> <span class="q-option-ar ar-only">دوخة</span> <span class="q-option-en en-only">Dizziness</span></div>
+                                <div class="q-option"><span class="check"></span> <span class="q-option-ar ar-only">غثيان/قيء</span> <span class="q-option-en en-only">Nausea/Vomiting</span></div>
+                                <div class="q-option"><span class="check"></span> <span class="q-option-ar ar-only">نعاس</span> <span class="q-option-en en-only">Drowsiness</span></div>
+                                <div class="q-option"><span class="check"></span> <span class="q-option-ar ar-only">زيادة ضربات القلب</span> <span class="q-option-en en-only">Increased heart rate</span></div>
+                                <div class="q-option"><span class="check"></span> <span class="q-option-ar ar-only">نوبات صرع</span> <span class="q-option-en en-only">Seizures</span></div>
+                                <div class="q-option"><span class="check"></span> <span class="q-option-ar ar-only">إدمان/رغبة ملحة</span> <span class="q-option-en en-only">Addiction/Craving</span></div>
+                                <div class="q-option"><span class="check"></span> <span class="q-option-ar ar-only">لا شيء</span> <span class="q-option-en en-only">None</span></div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+            <!-- ═══════════ SECTION E ═══════════ -->
+            <div class="q-section reveal">
+                <div class="q-section-header" onclick="toggleSection(this)">
+                    <div class="q-section-icon"><i class="fa-solid fa-brain"></i></div>
+                    <div class="q-section-titles">
+                        <div class="q-section-title-ar">القسم هـ: المعرفة والاتجاهات</div>
+                        <div class="q-section-title-en">Section E: Knowledge and Attitudes</div>
+                    </div>
+                    <div class="q-section-badge">4 أسئلة</div>
+                    <i class="fa-solid fa-chevron-down q-section-toggle"></i>
+                </div>
+                <div class="q-section-body">
+                    <div class="q-section-content">
+
+                        <div class="q-item">
+                            <div class="q-text-ar"><span class="q-number">19</span> <span class="ar-only">هل سمعت عن المخاطر المرتبطة باستخدام الترامادول؟</span></div>
+                            <span class="q-text-en en-only">Have you heard about the risks associated with tramadol use?</span>
+                            <div class="q-options">
+                                <div class="q-option"><span class="radio"></span> <span class="q-option-ar ar-only">نعم</span> <span class="q-option-en en-only">Yes</span></div>
+                                <div class="q-option"><span class="radio"></span> <span class="q-option-ar ar-only">لا</span> <span class="q-option-en en-only">No</span></div>
+                            </div>
+                        </div>
+
+                        <div class="q-item">
+                            <div class="q-text-ar"><span class="q-number">20</span> <span class="ar-only">ما مدى خطورة الترامادول في رأيك؟</span></div>
+                            <span class="q-text-en en-only">How harmful do you think tramadol is?</span>
+                            <div class="q-options">
+                                <div class="q-option"><span class="radio"></span> <span class="q-option-ar ar-only">غير ضار</span> <span class="q-option-en en-only">Not harmful</span></div>
+                                <div class="q-option"><span class="radio"></span> <span class="q-option-ar ar-only">ضار قليلاً</span> <span class="q-option-en en-only">Slightly harmful</span></div>
+                                <div class="q-option"><span class="radio"></span> <span class="q-option-ar ar-only">ضار بشكل متوسط</span> <span class="q-option-en en-only">Moderately harmful</span></div>
+                                <div class="q-option"><span class="radio"></span> <span class="q-option-ar ar-only">ضار جداً</span> <span class="q-option-en en-only">Very harmful</span></div>
+                                <div class="q-option"><span class="radio"></span> <span class="q-option-ar ar-only">لا أعرف</span> <span class="q-option-en en-only">Don't know</span></div>
+                            </div>
+                        </div>
+
+                        <div class="q-item">
+                            <div class="q-text-ar"><span class="q-number">21</span> <span class="ar-only">هل تعتقد أن الترامادول سهل الحصول عليه في عدن؟</span></div>
+                            <span class="q-text-en en-only">Do you think tramadol is easy to obtain in Aden?</span>
+                            <div class="q-options">
+                                <div class="q-option"><span class="radio"></span> <span class="q-option-ar ar-only">سهل جداً</span> <span class="q-option-en en-only">Very easy</span></div>
+                                <div class="q-option"><span class="radio"></span> <span class="q-option-ar ar-only">سهل</span> <span class="q-option-en en-only">Easy</span></div>
+                                <div class="q-option"><span class="radio"></span> <span class="q-option-ar ar-only">صعب</span> <span class="q-option-en en-only">Difficult</span></div>
+                                <div class="q-option"><span class="radio"></span> <span class="q-option-ar ar-only">صعب جداً</span> <span class="q-option-en en-only">Very difficult</span></div>
+                                <div class="q-option"><span class="radio"></span> <span class="q-option-ar ar-only">لا أعرف</span> <span class="q-option-en en-only">Don't know</span></div>
+                            </div>
+                        </div>
+
+                        <div class="q-item">
+                            <div class="q-text-ar"><span class="q-number">22</span> <span class="ar-only">هل ستطلب المساعدة إذا واجهتَ أنت أو صديقك مشكلة مع الترامادول؟</span></div>
+                            <span class="q-text-en en-only">Would you seek help if you or a friend had problems with tramadol?</span>
+                            <div class="q-options" style="margin-bottom: 12px;">
+                                <div class="q-option"><span class="radio"></span> <span class="q-option-ar ar-only">نعم</span> <span class="q-option-en en-only">Yes</span></div>
+                                <div class="q-option"><span class="radio"></span> <span class="q-option-ar ar-only">لا</span> <span class="q-option-en en-only">No</span></div>
+                                <div class="q-option"><span class="radio"></span> <span class="q-option-ar ar-only">ربما</span> <span class="q-option-en en-only">Maybe</span></div>
+                            </div>
+                            <div class="q-text-ar" style="font-size:0.85rem; color: var(--text-gray); margin-bottom: 8px;">
+                                <span class="ar-only">— إذا نعم، ممن ستطلب المساعدة؟</span>
+                            </div>
+                            <span class="q-text-en en-only" style="margin-bottom: 10px;">If Yes, from whom?</span>
+                            <div class="q-options">
+                                <div class="q-option"><span class="check"></span> <span class="q-option-ar ar-only">العائلة</span> <span class="q-option-en en-only">Family</span></div>
+                                <div class="q-option"><span class="check"></span> <span class="q-option-ar ar-only">صديق</span> <span class="q-option-en en-only">Friend</span></div>
+                                <div class="q-option"><span class="check"></span> <span class="q-option-ar ar-only">خدمة صحة الجامعة</span> <span class="q-option-en en-only">University health service</span></div>
+                                <div class="q-option"><span class="check"></span> <span class="q-option-ar ar-only">طبيب</span> <span class="q-option-en en-only">Doctor</span></div>
+                                <div class="q-option"><span class="check"></span> <span class="q-option-ar ar-only">رجل دين</span> <span class="q-option-en en-only">Religious leader</span></div>
+                                <div class="q-option"><span class="check"></span> <span class="q-option-ar ar-only">أخرى</span> <span class="q-option-en en-only">Other</span></div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+            <!-- ═══════════ SECTION F ═══════════ -->
+            <div class="q-section reveal">
+                <div class="q-section-header" onclick="toggleSection(this)">
+                    <div class="q-section-icon"><i class="fa-solid fa-heart-pulse"></i></div>
+                    <div class="q-section-titles">
+                        <div class="q-section-title-ar">القسم و: الصحة النفسية والضغط الأكاديمي</div>
+                        <div class="q-section-title-en">Section F: Mental Health and Academic Stress</div>
+                    </div>
+                    <div class="q-section-badge">4 أسئلة</div>
+                    <i class="fa-solid fa-chevron-down q-section-toggle"></i>
+                </div>
+                <div class="q-section-body">
+                    <div class="q-section-content">
+
+                        <div class="q-item">
+                            <div class="q-text-ar"><span class="q-number">23</span> <span class="ar-only">هل عانيت من حالة نفسية استلزمت استخدام الترامادول؟</span></div>
+                            <span class="q-text-en en-only">Have you suffered from a psychological condition that required the use of tramadol?</span>
+                            <div class="q-options">
+                                <div class="q-option"><span class="radio"></span> <span class="q-option-ar ar-only">نعم</span> <span class="q-option-en en-only">Yes</span></div>
+                                <div class="q-option"><span class="radio"></span> <span class="q-option-ar ar-only">لا</span> <span class="q-option-en en-only">No</span></div>
+                            </div>
+                        </div>
+
+                        <div class="q-item">
+                            <div class="q-text-ar"><span class="q-number">24</span> <span class="ar-only">خلال الشهر الماضي، كم مرة شعرت بالتوتر بسبب العمل الأكاديمي؟</span></div>
+                            <span class="q-text-en en-only">Over the past month, how often have you felt stressed about academic work?</span>
+                            <div class="q-options">
+                                <div class="q-option"><span class="radio"></span> <span class="q-option-ar ar-only">أبداً</span> <span class="q-option-en en-only">Never</span></div>
+                                <div class="q-option"><span class="radio"></span> <span class="q-option-ar ar-only">أحياناً</span> <span class="q-option-en en-only">Sometimes</span></div>
+                                <div class="q-option"><span class="radio"></span> <span class="q-option-ar ar-only">دائماً</span> <span class="q-option-en en-only">Always</span></div>
+                            </div>
+                        </div>
+
+                        <div class="q-item">
+                            <div class="q-text-ar"><span class="q-number">25</span> <span class="ar-only">خلال الشهر الماضي، كم مرة شعرت بالقلق أو الاكتئاب؟</span></div>
+                            <span class="q-text-en en-only">Over the past month, how often have you felt anxious or depressed?</span>
+                            <div class="q-options">
+                                <div class="q-option"><span class="radio"></span> <span class="q-option-ar ar-only">أبداً</span> <span class="q-option-en en-only">Never</span></div>
+                                <div class="q-option"><span class="radio"></span> <span class="q-option-ar ar-only">أحياناً</span> <span class="q-option-en en-only">Sometimes</span></div>
+                                <div class="q-option"><span class="radio"></span> <span class="q-option-ar ar-only">دائماً</span> <span class="q-option-en en-only">Always</span></div>
+                            </div>
+                        </div>
+
+                        <div class="q-item">
+                            <div class="q-text-ar"><span class="q-number">26</span> <span class="ar-only">هل تعتقد أن الضغط الأكاديمي ساهم في استخدامك للترامادول؟</span></div>
+                            <span class="q-text-en en-only">Do you think academic pressure contributed to your tramadol use?</span>
+                            <div class="q-options">
+                                <div class="q-option"><span class="radio"></span> <span class="q-option-ar ar-only">نعم</span> <span class="q-option-en en-only">Yes</span></div>
+                                <div class="q-option"><span class="radio"></span> <span class="q-option-ar ar-only">لا</span> <span class="q-option-en en-only">No</span></div>
+                                <div class="q-option"><span class="radio"></span> <span class="q-option-ar ar-only">لا ينطبق</span> <span class="q-option-en en-only">Not applicable</span></div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+            <!-- ═══════════ ANNEX 2: SAMPLE DISTRIBUTION ═══════════ -->
+            <div class="sample-section reveal">
+                <div class="sample-header">
+                    <div class="sample-header-icon"><i class="fa-solid fa-table-cells"></i></div>
+                    <div>
+                        <h3>الملحق 2: توزيع حجم العينة</h3>
+                        <span>Annex 2: Sample Size Distribution</span>
+                    </div>
+                </div>
+                <div class="sample-table-wrap">
+                    <table class="sample-table">
+                        <thead>
+                            <tr>
+                                <th>الكلية<br><small style="opacity:0.7">College</small></th>
+                                <th>عدد الطلاب<br><small style="opacity:0.7">Student No.</small></th>
+                                <th>المعادلة<br><small style="opacity:0.7">Equation</small></th>
+                                <th>حجم العينة المطلوب<br><small style="opacity:0.7">Required Sample</small></th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>كلية الطب<br><small style="color:var(--text-gray)">Medicine</small></td>
+                                <td>385</td>
+                                <td class="eq-cell">(385 ÷ 919) × 100</td>
+                                <td><strong>42</strong></td>
+                            </tr>
+                            <tr>
+                                <td>كلية الإدارة<br><small style="color:var(--text-gray)">Management</small></td>
+                                <td>305</td>
+                                <td class="eq-cell">(305 ÷ 919) × 100</td>
+                                <td><strong>33</strong></td>
+                            </tr>
+                            <tr>
+                                <td>كلية الهندسة<br><small style="color:var(--text-gray)">Engineering</small></td>
+                                <td>229</td>
+                                <td class="eq-cell">(229 ÷ 919) × 100</td>
+                                <td><strong>25</strong></td>
+                            </tr>
+                            <tr class="total-row">
+                                <td>المجموع<br><small>TOTAL</small></td>
+                                <td>919</td>
+                                <td>—</td>
+                                <td>100 طالب</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="footer-brand">
+            <div class="footer-brand-icon"><i class="fa-solid fa-flask-vial"></i></div>
+            <span class="footer-brand-text">HNAN Research</span>
+        </div>
+        <p class="footer-desc">دراسة إحصائية: انتشار واستخدام الترامادول بين طلاب الجامعات في عدن</p>
+        <div class="footer-divider"></div>
+        <p class="footer-copy">© 2026 جميع الحقوق محفوظة — إعداد: حنان | إشراف: د. حنان</p>
+    </footer>
+
+    <button id="scroll-top" aria-label="العودة للأعلى"><i class="fa-solid fa-arrow-up"></i></button>
+
+    <script>
+        // ═══ SCROLL ═══
+        window.addEventListener('scroll', () => {
+            const p = (window.scrollY / (document.documentElement.scrollHeight - window.innerHeight)) * 100;
+            document.getElementById('reading-progress').style.width = p + '%';
+            document.getElementById('main-nav').classList.toggle('scrolled', window.scrollY > 50);
+            document.getElementById('scroll-top').classList.toggle('visible', window.scrollY > 500);
+        });
+
+        // ═══ MOBILE MENU ═══
+        const mm = document.getElementById('mobile-menu');
+        document.getElementById('mobile-toggle').addEventListener('click', () => mm.classList.add('open'));
+        document.getElementById('mobile-close').addEventListener('click', () => mm.classList.remove('open'));
+        mm.querySelectorAll('a').forEach(a => a.addEventListener('click', () => mm.classList.remove('open')));
+
+        // ═══ SCROLL TOP ═══
+        document.getElementById('scroll-top').addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+
+        // ═══ SMOOTH SCROLL ═══
+        document.querySelectorAll('a[href^="#"]').forEach(a => {
+            a.addEventListener('click', function(e) {
+                e.preventDefault();
+                const t = document.querySelector(this.getAttribute('href'));
+                if (t) t.scrollIntoView({ behavior: 'smooth' });
+            });
+        });
+
+        // ═══ SECTION TOGGLE ═══
+        function toggleSection(header) {
+            const section = header.closest('.q-section');
+            section.classList.toggle('open');
+        }
+
+        // ═══ LANGUAGE SWITCH ═══
+        function switchLang(lang, btn) {
+            document.body.className = 'lang-' + lang;
+            document.querySelectorAll('.lang-btn').forEach(b => b.classList.remove('active'));
+            btn.classList.add('active');
+        }
+
+        // ═══ REVEAL ═══
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) entry.target.classList.add('active');
+            });
+        }, { threshold: 0.1 });
+        document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+    </script>
+</body>
+</html>
